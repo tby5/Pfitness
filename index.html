@@ -80,6 +80,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 
 /* marquee */
+.marquee-wrap{overflow-x:clip}
 .marquee{background:var(--sun);color:var(--ink);overflow:hidden;white-space:nowrap;padding:16px 0;transform:rotate(-1.4deg);margin:-26px -20px 0;position:relative;z-index:5;box-shadow:0 12px 40px rgba(0,0,0,.35)}
 .marquee div{display:inline-flex;gap:38px;padding-right:38px;animation:slide 26s linear infinite;font-family:var(--display);font-weight:900;font-size:2.2rem;text-transform:uppercase}
 .marquee b{color:var(--dusk-2);font-weight:900}
@@ -117,6 +118,48 @@ h2.display{font-size:clamp(3rem,8.5vw,7rem)}
 .clock .time{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:var(--txt,#fff1dc)}
 .clock .time b{font-family:var(--display);font-weight:900;font-size:clamp(3.4rem,10vw,6.4rem);line-height:.9}
 .clock .time span{font-weight:600;font-size:1.05rem;opacity:.9;max-width:230px;margin-inline:auto;margin-top:8px}
+
+/* gallery */
+.gallery{background:var(--dusk)}
+.g-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:26px 40px;margin-bottom:clamp(34px,5vw,56px)}
+.g-head .lede{margin:0}
+.mosaic{columns:3;column-gap:18px}
+.shot{display:block;width:100%;margin:0 0 18px;padding:0;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:zoom-in;break-inside:avoid;-webkit-tap-highlight-color:transparent}
+.shot:nth-child(odd){--r:-.6deg}
+.shot:nth-child(even){--r:.5deg}
+.shot .frame{position:relative;display:block;border-radius:22px;overflow:hidden;background:var(--dusk-2);box-shadow:0 14px 40px rgba(0,0,0,.45);transform:rotate(var(--r,0deg));transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.shot img{width:100%;height:auto;transition:transform .8s var(--ease)}
+.shot:focus-visible{outline:none}
+.shot:focus-visible .frame{outline:3px solid var(--lagoon);outline-offset:4px}
+.chip,.lb-loc{--dot:var(--sun);display:inline-flex;align-items:center;gap:7px;font-weight:700;color:var(--sand)}
+.chip[data-at="mc"],.lb-loc[data-at="mc"]{--dot:#3ddc84}
+.chip::before,.lb-loc::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--dot);box-shadow:0 0 10px var(--dot)}
+.chip{position:absolute;left:12px;top:12px;z-index:1;padding:6px 12px 6px 10px;border-radius:999px;background:rgba(27,16,48,.78);backdrop-filter:blur(8px);border:1px solid rgba(255,241,220,.22);font-size:.78rem;line-height:1.2}
+.cap{position:absolute;inset:auto 0 0 0;padding:56px 18px 16px;background:linear-gradient(0deg,rgba(14,8,32,.92) 10%,rgba(14,8,32,0));font-weight:700;font-size:1rem;line-height:1.25;opacity:0;transform:translateY(10px);transition:opacity .35s,transform .45s var(--ease)}
+.shot:focus-visible .cap{opacity:1;transform:none}
+.shot.poster .cap,.shot.poster .chip{display:none}
+@media (hover:hover){
+  .shot:hover .frame{transform:rotate(0) scale(1.02);box-shadow:0 0 0 3px var(--amber),0 26px 60px rgba(0,0,0,.6)}
+  .shot:hover .cap{opacity:1;transform:none}
+  .shot:hover img{transform:scale(1.04)}
+}
+@media (hover:none){.cap{display:none}}
+
+/* lightbox */
+body.lb-open{overflow:hidden}
+.lb{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;color:var(--sand);overflow:hidden}
+.lb::backdrop{background:rgba(12,7,26,.94);backdrop-filter:blur(6px)}
+.lb[open]{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;padding:76px max(14px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));animation:lbin .25s both}
+@keyframes lbin{from{opacity:0}}
+.lb-x{position:absolute;top:max(16px,env(safe-area-inset-top));right:max(16px,env(safe-area-inset-right));padding:10px 20px;cursor:pointer;font-family:var(--body)}
+.lb-fig{display:grid;gap:14px;justify-items:center;align-content:center;min-width:0;min-height:0}
+.lb-fig img{width:auto;height:auto;max-width:100%;max-height:calc(100vh - 176px);max-height:calc(100svh - 176px);object-fit:contain;border-radius:18px;background:var(--dusk-2);box-shadow:0 30px 90px rgba(0,0,0,.6);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.lb-fig figcaption{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;text-align:center;font-size:1.05rem}
+.lb-fig figcaption b{font-weight:700}
+.lb-n{opacity:.65;font-weight:600;font-size:.92rem}
+.lb-nav{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:rgba(255,241,220,.06);border:2px solid rgba(255,241,220,.35);color:var(--sand);cursor:pointer;transition:background .25s,border-color .25s,color .25s,transform .25s var(--ease)}
+.lb-nav:hover{background:var(--amber);border-color:var(--amber);color:var(--ink)}
+.lb-nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 
 /* pricing */
 .pricing{background:linear-gradient(180deg,var(--dusk) 0,#5a1f6e 14%,#c2432f 55%,var(--sun) 100%);padding:clamp(90px,12vw,160px) 0}
@@ -215,6 +258,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
   .marquee div{font-size:1.7rem}
   .hero h1 .row:nth-child(2) span{-webkit-text-stroke:2px var(--sand)}
 }
+@media (max-width:760px){
+  .mosaic{columns:2;column-gap:12px}
+  .shot{margin-bottom:12px}
+  .shot .frame{border-radius:16px}
+  .chip{left:8px;top:8px;padding:5px 9px 5px 8px;font-size:.7rem}
+  .lb[open]{grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) auto;padding-top:68px}
+  .lb-fig{grid-column:1/-1;grid-row:1}
+  .lb-fig img{max-height:calc(100vh - 230px);max-height:calc(100svh - 230px)}
+  .lb-nav{grid-row:2;grid-column:1;justify-self:start}
+  .lb-nav.next{grid-column:2;justify-self:end}
+}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
   /* keep the marquee scrolling for reduced-motion users, but much slower */
@@ -235,6 +289,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
     <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
     <div class="links" id="links">
       <a href="#open">24/7</a>
+      <a href="#gallery">Gallery</a>
       <a href="#pricing">Pricing</a>
       <a href="#buddy">Buddy Pass</a>
       <a href="#visit">Visit</a>
@@ -271,6 +326,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
   <div class="scrollhint">Scroll</div>
 </header>
 
+<div class="marquee-wrap">
 <div class="marquee" aria-hidden="true">
   <div>
     <span>Open 24/7</span><b>✺</b><span>No signup fee</span><b>✺</b><span>Day pass $35</span><b>✺</b><span>Bring a buddy</span><b>✺</b><span>San Dimas, CA</span><b>✺</b>
@@ -278,6 +334,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
     <span>Open 24/7</span><b>✺</b><span>No signup fee</span><b>✺</b><span>Day pass $35</span><b>✺</b><span>Bring a buddy</span><b>✺</b><span>San Dimas, CA</span><b>✺</b>
     <span>Open 24/7</span><b>✺</b><span>No signup fee</span><b>✺</b><span>Day pass $35</span><b>✺</b><span>Bring a buddy</span><b>✺</b><span>San Dimas, CA</span><b>✺</b>
   </div>
+</div>
 </div>
 
 <section class="pad" id="why">
@@ -310,6 +367,87 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
         </svg>
         <div class="time"><b id="clk">12:00 AM</b><span id="cap">Before the city wakes up</span></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="pad gallery" id="gallery" aria-labelledby="g-title">
+  <div class="wrap">
+    <div class="g-head">
+      <h2 class="display" id="g-title"><span class="mask"><span>Take a look</span></span><span class="mask" style="--d:.12s"><span>inside.</span></span></h2>
+      <p class="lede rv" style="--d:.08s">The floor, the walls, and the people who train at Paradise. Select any photo to enlarge it.</p>
+    </div>
+    <div class="mosaic rv" style="--d:.05s">
+      <button class="shot" type="button" data-full="images/members-mural.webp" data-cap="In front of the Paradise wall" data-loc="San Dimas" data-at="sd" aria-label="View larger: In front of the Paradise wall">
+        <span class="frame">
+          <img src="images/members-mural-sm.webp" width="720" height="900" loading="lazy" decoding="async" alt="Three people pose with raised fists in front of a black brick wall painted with the word Paradise in chrome and gold graffiti lettering, with palm trees inside the letters.">
+          <span class="chip" data-at="sd">San Dimas</span>
+          <span class="cap">In front of the Paradise wall</span>
+        </span>
+      </button>
+      <button class="shot" type="button" data-full="images/hex-lights.webp" data-cap="Under the hex lights" data-loc="McAllen, TX" data-at="mc" aria-label="View larger: Under the hex lights">
+        <span class="frame">
+          <img src="images/hex-lights-sm.webp" width="720" height="960" loading="lazy" decoding="async" alt="Looking down a dark gym from behind a flat bench, with a hexagon-patterned white LED ceiling light edged in green and a lit Paradise Gym sign at the far end.">
+          <span class="chip" data-at="mc">McAllen, TX</span>
+          <span class="cap">Under the hex lights</span>
+        </span>
+      </button>
+      <button class="shot" type="button" data-full="images/floor-overhead.webp" data-cap="The floor from above" data-loc="McAllen, TX" data-at="mc" aria-label="View larger: The floor from above">
+        <span class="frame">
+          <img src="images/floor-overhead-sm.webp" width="720" height="960" loading="lazy" decoding="async" alt="View from an upper level over a dark gym floor filled with green-padded machines, a green LED line along the walls and a Welcome to Paradise banner.">
+          <span class="chip" data-at="mc">McAllen, TX</span>
+          <span class="cap">The floor from above</span>
+        </span>
+      </button>
+      <button class="shot" type="button" data-full="images/welcome-sign.webp" data-cap="Welcome to Paradise" data-loc="San Dimas" data-at="sd" aria-label="View larger: Welcome to Paradise">
+        <span class="frame">
+          <img src="images/welcome-sign-sm.webp" width="720" height="889" loading="lazy" decoding="async" alt="A gold Paradise Gym crown logo on a black slatted wall beside an arched mirror that reads Welcome to Paradise, with the words It’s official! and a Holy Macro! logo.">
+          <span class="chip" data-at="sd">San Dimas</span>
+          <span class="cap">Welcome to Paradise</span>
+        </span>
+      </button>
+      <button class="shot poster" type="button" data-full="images/mcallen-flyer.webp" data-cap="Paradise Gym #2 in McAllen, TX. 20,000 sq ft." data-loc="McAllen, TX" data-at="mc" aria-label="View larger: Paradise Gym #2 in McAllen, TX. 20,000 sq ft.">
+        <span class="frame">
+          <img src="images/mcallen-flyer-sm.webp" width="720" height="720" loading="lazy" decoding="async" alt="Flyer for Paradise Gym #2 at 1001 N. Jackson Road, McAllen, Texas 78501. It lists a grand opening on November 28th and 20,000 square feet, over a photo of the gym floor.">
+          <span class="chip" data-at="mc">McAllen, TX</span>
+          <span class="cap">Paradise Gym #2 in McAllen, TX. 20,000 sq ft.</span>
+        </span>
+      </button>
+      <button class="shot" type="button" data-full="images/first-session.webp" data-cap="First session, survived" data-loc="San Dimas" data-at="sd" aria-label="View larger: First session, survived">
+        <span class="frame">
+          <img src="images/first-session-sm.webp" width="720" height="900" loading="lazy" decoding="async" alt="Two men pose in front of a wall mural. One flexes and holds a sign reading I survived! My 1st session! #UNSTOPPABLE.">
+          <span class="chip" data-at="sd">San Dimas</span>
+          <span class="cap">First session, survived</span>
+        </span>
+      </button>
+      <button class="shot" type="button" data-full="images/floor-sign.webp" data-cap="The main floor" data-loc="McAllen, TX" data-at="mc" aria-label="View larger: The main floor">
+        <span class="frame">
+          <img src="images/floor-sign-sm.webp" width="720" height="540" loading="lazy" decoding="async" alt="Wide view of a dark gym floor with rows of plate-loaded machines, a green LED line along the back wall and a lit Paradise Gym sign between two TVs.">
+          <span class="chip" data-at="mc">McAllen, TX</span>
+          <span class="cap">The main floor</span>
+        </span>
+      </button>
+      <button class="shot" type="button" data-full="images/saunas.webp" data-cap="Sauna cabins" data-loc="McAllen, TX" data-at="mc" aria-label="View larger: Sauna cabins">
+        <span class="frame">
+          <img src="images/saunas-sm.webp" width="720" height="960" loading="lazy" decoding="async" alt="Two wood-lined sauna cabins glowing green on a dark upper level behind a chain-link railing.">
+          <span class="chip" data-at="mc">McAllen, TX</span>
+          <span class="cap">Sauna cabins</span>
+        </span>
+      </button>
+      <button class="shot" type="button" data-full="images/leg-day.webp" data-cap="Leg day" data-loc="San Dimas" data-at="sd" aria-label="View larger: Leg day">
+        <span class="frame">
+          <img src="images/leg-day-sm.webp" width="720" height="900" loading="lazy" decoding="async" alt="A woman squats on a platform machine with a belt and chain attached, gripping the upright with one hand.">
+          <span class="chip" data-at="sd">San Dimas</span>
+          <span class="cap">Leg day</span>
+        </span>
+      </button>
+      <button class="shot" type="button" data-full="images/floor-wide.webp" data-cap="Rows of plate-loaded machines" data-loc="McAllen, TX" data-at="mc" aria-label="View larger: Rows of plate-loaded machines">
+        <span class="frame">
+          <img src="images/floor-wide-sm.webp" width="720" height="960" loading="lazy" decoding="async" alt="Wide shot of a large dark gym with rows of green-padded plate-loaded machines, green LED strips on the walls and a Welcome to Paradise banner.">
+          <span class="chip" data-at="mc">McAllen, TX</span>
+          <span class="cap">Rows of plate-loaded machines</span>
+        </span>
+      </button>
     </div>
   </div>
 </section>
@@ -398,6 +536,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
     <span></span>
   </div>
 </footer>
+
+<dialog class="lb" id="lb" aria-label="Photo viewer">
+  <button class="btn ghost lb-x" type="button" id="lbclose">Close</button>
+  <button class="lb-nav prev" type="button" id="lbprev" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <figure class="lb-fig">
+    <img id="lbimg" alt="" draggable="false">
+    <figcaption><b id="lbcap"></b><span class="lb-loc" id="lbloc"></span><span class="lb-n" id="lbcount"></span></figcaption>
+  </figure>
+  <button class="lb-nav next" type="button" id="lbnext" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</dialog>
 
 <script>
 (() => {
@@ -595,6 +743,54 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
     menu.setAttribute('aria-expanded', o); menu.textContent = o ? 'Close' : 'Menu';
   });
   $$('a', links).forEach(a => a.addEventListener('click', () => { links.classList.remove('open'); menu.textContent = 'Menu'; menu.setAttribute('aria-expanded', false); }));
+
+  /* ---------- photo gallery lightbox ---------- */
+  const shots = $$('.shot'), lb = $('#lb');
+  if (shots.length && lb && typeof lb.showModal === 'function') {
+    const lbImg = $('#lbimg'), lbCap = $('#lbcap'), lbLoc = $('#lbloc'), lbCount = $('#lbcount');
+    let cur = 0, opener = null, x0 = null;
+    const at = i => shots[(i + shots.length) % shots.length];
+    function show(i) {
+      cur = (i + shots.length) % shots.length;
+      const s = shots[cur];
+      lbImg.src = s.dataset.full;
+      lbImg.alt = $('img', s).alt;
+      lbCap.textContent = s.dataset.cap;
+      lbLoc.textContent = s.dataset.loc; lbLoc.dataset.at = s.dataset.at;
+      lbCount.textContent = `${cur + 1} of ${shots.length}`;
+      [cur + 1, cur - 1].forEach(k => { new Image().src = at(k).dataset.full; });   // warm the neighbours
+    }
+    function openAt(i, from) {
+      opener = from;
+      show(i);
+      const gap = innerWidth - document.documentElement.clientWidth;               // keep the page from jumping when the scrollbar hides
+      if (gap > 0) document.body.style.paddingRight = gap + 'px';
+      document.body.classList.add('lb-open');
+      lb.showModal();
+    }
+    shots.forEach((s, i) => s.addEventListener('click', () => openAt(i, s)));
+    $('#lbclose').addEventListener('click', () => lb.close());
+    $('#lbprev').addEventListener('click', () => show(cur - 1));
+    $('#lbnext').addEventListener('click', () => show(cur + 1));
+    lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });         // click outside the photo
+    lb.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1); }
+    });
+    lb.addEventListener('close', () => {
+      document.body.classList.remove('lb-open'); document.body.style.paddingRight = '';
+      lbImg.removeAttribute('src');
+      if (opener) opener.focus({ preventScroll: true });
+    });
+    /* swipe left / right on touch screens */
+    lbImg.addEventListener('pointerdown', e => { x0 = e.clientX; });
+    lbImg.addEventListener('pointercancel', () => { x0 = null; });
+    lbImg.addEventListener('pointerup', e => {
+      if (x0 === null) return;
+      const dx = e.clientX - x0; x0 = null;
+      if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1));
+    });
+  }
 })();
 </script>
 </body>
