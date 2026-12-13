@@ -81,7 +81,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px
 
 /* marquee */
 .marquee{background:var(--sun);color:var(--ink);overflow:hidden;white-space:nowrap;padding:16px 0;transform:rotate(-1.4deg);margin:-26px -20px 0;position:relative;z-index:5;box-shadow:0 12px 40px rgba(0,0,0,.35)}
-.marquee div{display:inline-flex;gap:38px;animation:slide 26s linear infinite;font-family:var(--display);font-weight:900;font-size:2.2rem;text-transform:uppercase}
+.marquee div{display:inline-flex;gap:38px;padding-right:38px;animation:slide 26s linear infinite;font-family:var(--display);font-weight:900;font-size:2.2rem;text-transform:uppercase}
 .marquee b{color:var(--dusk-2);font-weight:900}
 @keyframes slide{to{transform:translateX(-50%)}}
 
@@ -154,6 +154,7 @@ h2.display{font-size:clamp(3rem,8.5vw,7rem)}
 .pass h3{font-family:var(--display);font-weight:900;font-size:2rem;text-transform:uppercase;line-height:1}
 .pass p{font-size:.92rem;opacity:.85;max-width:320px;margin-top:4px}
 .pass .pp{font-family:var(--display);font-weight:900;font-size:3.4rem;color:var(--amber);line-height:1}
+.pass .pnote{font-size:.78rem;font-weight:700;opacity:.75;margin-top:4px}
 .fine{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;color:var(--ink);font-size:.92rem;font-weight:500}
 .fine div{border-top:3px solid var(--ink);padding-top:12px}
 .fine b{display:block;font-size:1rem;margin-bottom:2px}
@@ -216,6 +217,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
+  /* keep the marquee scrolling for reduced-motion users, but much slower */
+  .marquee div{animation:slide 90s linear infinite!important}
   html{scroll-behavior:auto}
   .rv,.mask>span,.hero h1 .row span{opacity:1;transform:none}
   .hero-sub{opacity:1}
@@ -270,6 +273,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
 
 <div class="marquee" aria-hidden="true">
   <div>
+    <span>Open 24/7</span><b>✺</b><span>No signup fee</span><b>✺</b><span>Day pass $35</span><b>✺</b><span>Bring a buddy</span><b>✺</b><span>San Dimas, CA</span><b>✺</b>
+    <span>Open 24/7</span><b>✺</b><span>No signup fee</span><b>✺</b><span>Day pass $35</span><b>✺</b><span>Bring a buddy</span><b>✺</b><span>San Dimas, CA</span><b>✺</b>
     <span>Open 24/7</span><b>✺</b><span>No signup fee</span><b>✺</b><span>Day pass $35</span><b>✺</b><span>Bring a buddy</span><b>✺</b><span>San Dimas, CA</span><b>✺</b>
     <span>Open 24/7</span><b>✺</b><span>No signup fee</span><b>✺</b><span>Day pass $35</span><b>✺</b><span>Bring a buddy</span><b>✺</b><span>San Dimas, CA</span><b>✺</b>
   </div>
@@ -328,11 +333,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
     <div class="short">
       <div class="pass rv">
         <div><h3>Day Pass</h3><p>Must be used day of purchase. Non-transferable and non-refundable.</p></div>
-        <div style="text-align:right"><div class="pp">$35</div><a class="btn" style="margin-top:10px;padding:10px 20px" href="https://paradisegym.gymmasteronline.com/portal/signup/details/f982b625ee934128fbfaff60c5b52a7a?companyid=2&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlE_Zcrv5xFf07YiTc53FFoIoX21IF5zcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadVh0SInVKYeUiSmBQ42aGXYkSTIbj9ojts2VXNjUbh83jzGBINeZw2ZN9Wqg_aem_FGwxOk-ODpcIvwUDl_efnw&utm_content=link_in_bio&utm_medium=social&utm_source=ig" target="_blank" rel="noopener">Get it</a></div>
+        <div style="text-align:right"><div class="pp">$35</div><div class="pnote">Paid once &middot; fixed term</div><a class="btn" style="margin-top:10px;padding:10px 20px" href="https://paradisegym.gymmasteronline.com/portal/signup/details/f982b625ee934128fbfaff60c5b52a7a?companyid=2&amp;utm_content=link_in_bio&amp;utm_medium=social&amp;utm_source=ig" target="_blank" rel="noopener" aria-label="Get the Day Pass">Get it</a></div>
       </div>
       <div class="pass rv" style="--d:.1s">
         <div><h3>One Week Pass</h3><p>7 consecutive days for one person. No guests. Expires on its own, no cancelling needed.</p></div>
-        <div style="text-align:right"><div class="pp">$79.99</div><a class="btn" style="margin-top:10px;padding:10px 20px" href="https://paradisegym.gymmasteronline.com/portal/signup/details/28442afdbc3132df8c12f412e4c5d462?companyid=2&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlE_Zcrv5xFf07YiTc53FFoIoX21IF5zcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadVh0SInVKYeUiSmBQ42aGXYkSTIbj9ojts2VXNjUbh83jzGBINeZw2ZN9Wqg_aem_FGwxOk-ODpcIvwUDl_efnw&utm_content=link_in_bio&utm_medium=social&utm_source=ig" target="_blank" rel="noopener">Get it</a></div>
+        <div style="text-align:right"><div class="pp">$79.99</div><div class="pnote">Paid once &middot; fixed term</div><a class="btn" style="margin-top:10px;padding:10px 20px" href="https://paradisegym.gymmasteronline.com/portal/signup/details/28442afdbc3132df8c12f412e4c5d462?companyid=2" target="_blank" rel="noopener" aria-label="Get the One Week Pass">Get it</a></div>
       </div>
     </div>
 
@@ -401,27 +406,38 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
   $('#yr').textContent = new Date().getFullYear();
   const JOIN = 'https://paradisegym.gymmasteronline.com';
+  /* GymMaster signup link for one plan. Pass tagged=true for the links that carry the Instagram link-in-bio UTM tags. */
+  const UTM = '&utm_content=link_in_bio&utm_medium=social&utm_source=ig';
+  const su = (id, tagged) => `${JOIN}/portal/signup/details/${id}?companyid=2${tagged ? UTM : ''}`;
 
   /* ---------- pricing data (from the gym's membership page) ---------- */
   const PLANS = {
     single: [
       { name: '12-Month Commitment', tag: 'Lowest monthly rate', price: '54.99', per: 'per month', hot: true,
+        url: su('71d469d78b59d8bc70b7af17fe3434b2'),
         list: ['24/7 gym access', 'Then month-to-month, no contract', '$49.99 annual facility fee'] },
       { name: 'Month-to-Month', tag: 'Total flexibility', price: '69.99', per: 'per month',
+        url: su('3adfb0880e0fe22bbf2efa46e996748a', true),
         list: ['24/7 gym access', 'No long-term commitment', '30 days notice to cancel'] },
       { name: '6 Month Pass', tag: 'Pay once, train for 6 months', price: '324.99', per: 'every 6 months',
+        url: su('2c1ae45943b817db3a41f4f7eecd99d8', true),
         list: ['24/7 gym access', 'No monthly payments', 'Annual fee included'] },
       { name: 'Paid in Full', tag: 'About $50 a month', price: '599.89', per: 'per year',
+        url: su('e3e25d27ea8bec2c46dccc65c6347900', true),
         list: ['12 months of 24/7 access', 'No monthly payments', 'Annual fee included'] }
     ],
     buddy: [
       { name: 'Buddy 12-Month', tag: 'Best monthly Buddy rate', price: '74.99', per: 'per month', hot: true,
+        url: su('18c8d50512032dfa4ce4364c63d7d9db', true),
         list: ['24/7 access plus 1 guest per visit', 'Then month-to-month, no contract', '$49.99 annual facility fee'] },
       { name: 'Buddy Month-to-Month', tag: 'Total flexibility', price: '89.99', per: 'per month',
+        url: su('df6ca158035f13312d58c5fb5fbf5203'),
         list: ['24/7 access plus 1 guest per visit', 'No long-term commitment', '30 days notice to cancel'] },
       { name: '6 Month Buddy', tag: 'Pay once, train for 6 months', price: '449.99', per: 'every 6 months',
+        url: su('3f49541154dcf754058677ebcd1e9d3c', true),
         list: ['24/7 access plus 1 guest per visit', 'No monthly payments', 'Annual fee included'] },
       { name: 'Buddy Paid in Full', tag: 'About $67 a month', price: '799.89', per: 'per year',
+        url: su('455eead7fcb6827f518f13edbd865631'),
         list: ['12 months, 1 guest per visit', 'No monthly payments', 'Annual fee included'] }
     ]
   };
@@ -437,7 +453,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
         <div class="price"><sup>$</sup>${d}<small>.${c}</small></div>
         <div class="per">${p.per}</div>
         <ul>${p.list.map(l => `<li>${l}</li>`).join('')}</ul>
-        <a class="btn" href="${JOIN}" target="_blank" rel="noopener">Join ${p.name.replace(/^Buddy /, '')}</a>
+        <a class="btn" href="${(p.url || JOIN).replace(/&/g, '&amp;')}" target="_blank" rel="noopener">Join ${p.name.replace(/^Buddy /, '')}</a>
       </article>`;
     }).join('');
     if (animate) { grid.classList.remove('swap'); void grid.offsetWidth; grid.classList.add('swap'); }
