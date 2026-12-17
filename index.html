@@ -3,466 +3,400 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Paradise Gym | Open When You Are</title>
-<meta name="description" content="Paradise Gym at 1034 Arrow Hwy, San Dimas. 24/7 access, no signup fee, Buddy Pass plans and flexible memberships from $54.99/month.">
-<meta property="og:title" content="Paradise Gym | 24/7 Gym in San Dimas">
-<meta property="og:description" content="24/7 access. No signup fee. Memberships from $54.99/month.">
-<meta name="theme-color" content="#ffffff">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%23ff8a00'/></svg>">
+<title>24/7 Gym in San Dimas, CA | Paradise Gym</title>
+<meta name="description" content="Newly renovated 24/7 gym at 1034 Arrow Hwy, San Dimas. No signup fee, $35 day pass and memberships from $54.99/month with a 12-month commitment.">
+<meta property="og:title" content="Paradise Gym | Newly renovated 24/7 gym in San Dimas">
+<meta property="og:description" content="Train any hour. No signup fee. Day pass $35.">
+<meta name="theme-color" content="#0a0d14">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 6l38 22v44L50 94 12 72V28z' fill='none' stroke='%23bfe3ff' stroke-width='10'/></svg>">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ExerciseGym", "name": "Paradise Gym", "address": {"@type": "PostalAddress", "streetAddress": "1034 Arrow Hwy", "addressLocality": "San Dimas", "addressRegion": "CA", "addressCountry": "US"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+/* colours sampled from the renovated interior */
 :root{
-  --ink:#17202e; --muted:#4a586b; --white:#fff; --mist:#f4f8fa; --sky:#e8f6fc; --aqua:#e2f6f3; --line:#e1e9ef;
-  --sun:#ff8a1f; --gold:#ffc53d; --coral:#ff5a66; --flame:#d45500; --lagoon:#0b7a73;
+  --wall:#0a0d14; --panel:#111622; --raised:#181f2e; --line:#283145;
+  --text:#f4f7fc; --dim:#aeb8ca; --led:#bfe3ff; --brass:#dda65c; --brass-deep:#865719;
+  --wood:#8b5a36; --porcelain:#edf0f4; --ink:#10141d; --slate:#4c586c;
   --display:'Big Shoulders Display',Impact,sans-serif;
   --body:'Figtree',system-ui,-apple-system,sans-serif;
-  --ease:cubic-bezier(.2,.8,.2,1);
-  color-scheme:light;
+  color-scheme:dark;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font-family:var(--body);background:var(--white);color:var(--ink);line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font-family:var(--body);background:var(--wall);color:var(--text);line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 img,svg,video{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-:focus-visible{outline:3px solid var(--lagoon);outline-offset:3px;border-radius:6px}
+:focus-visible{outline:3px solid var(--led);outline-offset:3px;border-radius:6px}
 .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
-.display{font-family:var(--display);font-weight:900;line-height:.9;letter-spacing:-.005em;text-transform:uppercase}
+h1,h2,h3{font-family:var(--display);font-weight:900;text-transform:uppercase;line-height:.92}
+h1{font-size:clamp(3.9rem,9vw,7.8rem)}
+h2{font-size:clamp(2.8rem,6.5vw,5.2rem)}
+.lede{font-size:1.15rem;color:var(--dim);max-width:520px;margin-top:18px}
+.kicker{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--led);margin-bottom:16px}
+.kicker::before{content:"";width:14px;height:16px;background:var(--led);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.pad{padding:clamp(72px,9vw,128px) 0}
 
-#bar{position:fixed;top:0;left:0;height:4px;width:100%;background:linear-gradient(90deg,var(--gold),var(--coral));transform-origin:0 50%;transform:scaleX(0);z-index:100}
-
-/* nav */
-nav{position:fixed;inset:0 0 auto 0;z-index:90;padding:14px 0;transition:background .3s,box-shadow .3s,padding .3s}
-nav.scrolled{background:rgba(255,255,255,.93);backdrop-filter:blur(14px);padding:9px 0;box-shadow:0 1px 0 var(--line)}
+nav{position:fixed;inset:0 0 auto 0;z-index:90;padding:12px 0;transition:background .3s,box-shadow .3s}
+nav.scrolled{background:rgba(10,13,20,.96);box-shadow:0 1px 0 var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:900;font-size:1.7rem;text-transform:uppercase;letter-spacing:.01em}
-.logo i{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe08a,var(--sun) 60%,var(--coral))}
-.links{display:flex;align-items:center;gap:28px;font-weight:600;font-size:.95rem}
-.links a:not(.btn):hover{color:var(--flame)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:1rem;background:var(--sun);color:var(--ink);border:2px solid var(--sun);transition:transform .25s var(--ease),background .25s,color .25s,box-shadow .25s,border-color .25s;cursor:pointer;font-family:var(--body)}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,138,31,.35)}
-.btn.ghost{background:var(--white);color:var(--ink);border-color:#c9d5de}
-.btn.ghost:hover{border-color:var(--ink);box-shadow:none}
-.btn.dark{background:var(--ink);color:var(--white);border-color:var(--ink)}
-.btn.dark:hover{box-shadow:0 10px 24px rgba(23,32,46,.25)}
-#menu{display:none;background:none;border:0;color:var(--ink);font-size:1rem;font-weight:700;cursor:pointer;font-family:var(--body)}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:900;font-size:1.7rem;text-transform:uppercase}
+.logo i{width:20px;height:23px;background:var(--led);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.links{display:flex;align-items:center;gap:26px;font-weight:600;font-size:.95rem}
+.links a:not(.btn):hover{color:var(--brass)}
+#menu{display:none;background:none;border:0;color:var(--text);font:700 1rem var(--body);cursor:pointer;padding:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:10px;font:700 1rem var(--body);background:var(--brass);color:var(--ink);border:2px solid var(--brass);cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
+.btn:hover{background:#f0bd74;border-color:#f0bd74;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--text);border-color:#55617a}
+.btn.ghost:hover{border-color:var(--led);background:rgba(191,227,255,.08)}
+.links .btn{min-height:42px;padding:8px 18px}
 
 /* hero */
-.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:linear-gradient(180deg,var(--sky),var(--white) 85%);isolation:isolate}
-.palms{position:absolute;left:0;right:0;bottom:0;z-index:-1;height:26vh;min-height:170px;width:100%;pointer-events:none;color:#cdeee9}
-.hero-inner{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding:110px 0 80px}
-.eyebrow{display:inline-block;font-weight:700;font-size:.95rem;color:var(--lagoon);margin-bottom:18px}
-.hero h1{font-size:clamp(4.6rem,13.5vw,11.5rem)}
-.hero h1 .row{display:block;overflow:hidden;padding:.02em 0 .04em}
-.hero h1 .row>span{display:inline-block;transform:translateY(105%);animation:up 1.1s var(--ease) forwards}
-.hero h1 .row:nth-child(2)>span{animation-delay:.14s;background:linear-gradient(90deg,#ff9d1c,var(--coral));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.04em}
-@keyframes up{to{transform:none}}
-.hero p{max-width:500px;font-size:1.15rem;font-weight:500;color:var(--muted);margin:26px 0 30px}
+.hero{position:relative;overflow:hidden;isolation:isolate}
+.hex{position:absolute;top:-30px;right:-40px;width:min(760px,95vw);z-index:-1;fill:none;stroke:var(--led);stroke-width:4;stroke-linejoin:round;filter:drop-shadow(0 0 10px rgba(130,195,255,.85));opacity:.5}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;min-height:100svh;padding:104px 0 56px}
+.hero h1 em{font-style:normal;color:var(--brass);display:block}
+.offer{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:28px 0 26px}
+.offer strong{font:900 3.6rem/1 var(--display)}
+.offer strong small{font-size:1.4rem;color:var(--dim)}
+.offer span{font-size:.88rem;color:var(--dim);max-width:250px;line-height:1.4}
 .cta-row{display:flex;gap:12px;flex-wrap:wrap}
 
-/* video tour */
-.tour{position:relative;justify-self:center;width:min(360px,78vw,calc((100svh - 190px) * .5625));min-width:250px}
-.tour::before{content:"";position:absolute;width:150%;aspect-ratio:1;border-radius:50%;left:-25%;top:-6%;z-index:-1;background:radial-gradient(circle,#ffd86b 0,#ffb53a 55%,#ff8a5c 100%);-webkit-mask:repeating-linear-gradient(180deg,#000 0 26px,transparent 26px 33px);mask:repeating-linear-gradient(180deg,#000 0 26px,transparent 26px 33px);opacity:.75}
-.tour video{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:30px;border:7px solid var(--white);background:#10141c;box-shadow:0 30px 70px rgba(23,32,46,.28)}
-.vbar{position:absolute;left:18px;right:18px;bottom:18px;display:flex;justify-content:space-between;gap:8px}
-.vbtn{font-family:var(--body);font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:999px;border:0;background:rgba(255,255,255,.93);color:var(--ink);cursor:pointer}
+/* video frame styled like the backlit mirrors on wood slats */
+.screen{position:relative;justify-self:center;padding:22px;border-radius:26px;background:repeating-linear-gradient(90deg,#1a1512 0 7px,#3a291d 7px 11px);width:min(390px,82vw,calc((100svh - 170px) * .5625 + 44px));min-width:250px}
+.screen video{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:10px;background:#05070b;box-shadow:0 0 0 2px #ffe2b4,0 0 34px 8px rgba(221,166,92,.55)}
+.vbar{position:absolute;left:34px;right:34px;bottom:34px;display:flex;justify-content:space-between;gap:8px}
+.vbtn{font:700 .82rem var(--body);min-height:36px;padding:7px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:rgba(10,13,20,.82);color:var(--text);cursor:pointer}
+.tag{position:absolute;top:34px;left:34px;background:var(--led);color:var(--ink);font-weight:700;font-size:.8rem;padding:6px 12px;border-radius:8px;z-index:1}
 
-/* marquee */
-.marquee-wrap{overflow-x:clip}
-.marquee{background:var(--gold);color:var(--ink);overflow:hidden;white-space:nowrap;padding:14px 0;transform:rotate(-1.4deg);margin:-24px -20px 0;position:relative;z-index:5}
-.marquee div{display:inline-flex;gap:38px;padding-right:38px;animation:slide 26s linear infinite;font-family:var(--display);font-weight:900;font-size:2rem;text-transform:uppercase}
-.marquee b{color:var(--white);font-weight:900}
-@keyframes slide{to{transform:translateX(-50%)}}
+/* facts */
+.facts{background:var(--panel);border-block:1px solid var(--line)}
+.facts ul{display:grid;grid-template-columns:repeat(4,1fr);list-style:none}
+.facts li{padding:26px 18px;text-align:center}
+.facts li+li{border-left:1px solid var(--line)}
+.facts b{display:block;font:900 clamp(2.4rem,5vw,3.6rem)/1 var(--display);color:var(--brass)}
+.facts span{font-weight:600;color:var(--dim);font-size:.95rem}
 
-/* sections */
-section{position:relative;z-index:1}
-.pad{padding:clamp(76px,10vw,140px) 0}
-h2.display{font-size:clamp(3rem,8vw,6.4rem)}
-.lede{font-size:1.2rem;max-width:560px;color:var(--muted)}
+/* renovation cards */
+.head{margin-bottom:44px}
+.amen{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.amen figure{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.amen img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.amen figcaption{padding:18px}
+.amen h3{font-size:1.8rem}
+.amen p{color:var(--dim);font-size:.93rem;margin-top:6px}
+.center-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 
-/* reveal */
-.rv{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
-.rv.in{opacity:1;transform:none}
-.mask{display:block;overflow:hidden;padding-bottom:.03em}
-.mask>span{display:block;transform:translateY(105%);transition:transform 1s var(--ease);transition-delay:var(--d,0s)}
-.mask.in>span{transform:none}
+/* floor */
+.floor{background:var(--panel)}
+.split{display:grid;grid-template-columns:1fr .8fr;gap:50px;align-items:center;margin-bottom:56px}
+.gear{list-style:none;margin-top:30px;border-top:1px solid var(--line)}
+.gear li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-weight:600}
+.gear li span{color:var(--dim);font-weight:500;text-align:right}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.shot{position:relative;display:block;width:100%;aspect-ratio:3/4;padding:0;border:0;border-radius:14px;overflow:hidden;background:var(--raised);cursor:zoom-in}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.shot:hover img{transform:scale(1.05)}
+.shot:focus-visible{outline-offset:2px}
+.cap{position:absolute;inset:auto 0 0 0;padding:44px 12px 12px;background:linear-gradient(0deg,rgba(5,7,11,.95),transparent);color:var(--text);font:700 .9rem/1.25 var(--body);text-align:left}
 
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px;border-top:2px solid var(--line)}
-.stat{padding:30px 24px 10px 0}
-.stat+.stat{padding-left:24px;border-left:2px solid var(--line)}
-.stat .n{font-family:var(--display);font-weight:900;font-size:clamp(3.4rem,7vw,6rem);line-height:1;color:var(--flame)}
-.stat p{margin-top:8px;font-weight:600;color:var(--muted)}
+/* pricing sits on porcelain, like the sinks and floors */
+.pricing{background:var(--porcelain);color:var(--ink)}
+.pricing .lede,.pricing .per,.pricing .fine,.pricing .src{color:var(--slate)}
+.pricing .kicker{color:var(--brass-deep)}
+.pricing .kicker::before{background:var(--brass-deep)}
+.p-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:26px;margin-bottom:44px}
+.toggle{display:inline-flex;background:#fff;padding:5px;border-radius:12px;border:1px solid #cfd6e0}
+.toggle button{min-width:132px;min-height:44px;padding:10px 18px;border:0;border-radius:8px;background:none;color:var(--ink);font:700 1rem var(--body);white-space:nowrap;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--ink);color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{position:relative;background:#fff;border:1px solid #d6dce5;border-radius:16px;padding:28px 22px 22px;display:flex;flex-direction:column}
+.card h3{font-size:1.95rem}
+.card .label{font-size:.85rem;font-weight:700;color:var(--brass-deep);margin-bottom:8px}
+.price{margin:20px 0 2px;font:900 4.2rem/.9 var(--display);display:flex;align-items:flex-start;gap:2px}
+.price sup,.price small{font-size:1.7rem;margin-top:6px}
+.per{font-weight:700;font-size:.95rem}
+.card ul{list-style:none;margin:18px 0 22px;display:grid;gap:8px;font-size:.94rem;font-weight:500}
+.card li{padding-left:22px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.35em;width:11px;height:13px;background:var(--brass-deep);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.card .btn{margin-top:auto;width:100%;background:#fff;border-color:var(--ink);color:var(--ink)}
+.card .btn:hover{background:var(--porcelain)}
+.card.hot{background:var(--wall);border-color:var(--wall);color:var(--text);box-shadow:0 0 0 3px var(--brass),0 22px 50px rgba(16,20,29,.28)}
+.card.hot .label{color:var(--brass)}
+.card.hot .per{color:var(--dim)}
+.card.hot li::before{background:var(--brass)}
+.card.hot .btn{background:var(--brass);border-color:var(--brass)}
+.badge{position:absolute;top:-14px;right:16px;background:var(--brass);color:var(--ink);font-weight:700;font-size:.82rem;padding:5px 12px;border-radius:8px}
+.short{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pass{background:#fff;border:2px dashed #b9c2d0;border-radius:16px;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.pass h3{font-size:2rem}
+.pass p{font-size:.92rem;color:var(--slate);max-width:290px;margin-top:4px}
+.pass .pp{font:900 3rem/1 var(--display);text-align:right;margin-bottom:8px}
+.pass .btn{background:var(--ink);border-color:var(--ink);color:var(--text)}
+.buddy{margin-top:18px;background:var(--wall);color:var(--text);border-radius:16px;padding:30px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.buddy h3{font-size:2.3rem}
+.buddy p{color:var(--dim);max-width:620px;margin-top:6px}
+.fine{margin-top:30px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;font-size:.92rem}
+.fine div{border-top:2px solid #b9c2d0;padding-top:12px}
+.fine b{display:block;color:var(--ink);font-size:1rem}
+.src{margin-top:22px;font-size:.82rem}
 
-/* 24h dial */
-.dial{height:320vh}
-.dial-stick{position:sticky;top:0;height:100svh;display:grid;place-items:center;overflow:hidden}
-.dial-bg{position:absolute;inset:0;background:#d4d8f6}
-.dial-in{position:relative;width:min(1180px,100% - 40px);display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
-.dial .lede{color:var(--ink)}
-.clock{position:relative;width:min(78vw,500px,58svh);aspect-ratio:1;margin-inline:auto}
-.clock svg{width:100%;height:100%;overflow:visible}
-.clock .time{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
-.clock .time b{font-family:var(--display);font-weight:900;font-size:clamp(3.2rem,9vw,6rem);line-height:.9}
-.clock .time span{font-weight:600;font-size:1.05rem;max-width:230px;margin-inline:auto;margin-top:8px}
-
-/* gallery */
-.gallery{background:var(--white)}
-.g-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:26px 40px;margin-bottom:clamp(34px,5vw,52px)}
-.mosaic{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.shot{display:block;width:100%;padding:0;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:zoom-in;-webkit-tap-highlight-color:transparent}
-.shot .frame{position:relative;display:block;aspect-ratio:3/4;border-radius:22px;overflow:hidden;background:var(--mist);box-shadow:0 12px 30px rgba(23,32,46,.16);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
-.shot img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
-.shot:focus-visible{outline:none}
-.shot:focus-visible .frame{outline:3px solid var(--lagoon);outline-offset:4px}
-.cap{position:absolute;inset:auto 0 0 0;padding:52px 16px 14px;background:linear-gradient(0deg,rgba(10,14,22,.9) 10%,rgba(10,14,22,0));color:var(--white);font-weight:700;line-height:1.25;opacity:0;transform:translateY(10px);transition:opacity .35s,transform .45s var(--ease)}
-.shot:focus-visible .cap{opacity:1;transform:none}
-@media (hover:hover){
-  .shot:hover .frame{transform:translateY(-6px);box-shadow:0 0 0 3px var(--sun),0 24px 48px rgba(23,32,46,.25)}
-  .shot:hover .cap{opacity:1;transform:none}
-  .shot:hover img{transform:scale(1.04)}
-}
-@media (hover:none){.cap{display:none}}
-
-/* lightbox (dark on purpose so photos stand out) */
-body.lb-open{overflow:hidden}
-.lb{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;color:var(--white);overflow:hidden}
-.lb::backdrop{background:rgba(12,16,24,.95)}
-.lb[open]{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;padding:76px max(14px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));animation:lbin .25s both}
-@keyframes lbin{from{opacity:0}}
-.lb-x{position:absolute;top:max(16px,env(safe-area-inset-top));right:max(16px,env(safe-area-inset-right));padding:10px 20px}
-.lb-fig{display:grid;gap:14px;justify-items:center;align-content:center;min-width:0;min-height:0}
-.lb-fig img{width:auto;height:auto;max-width:100%;max-height:calc(100vh - 176px);max-height:calc(100svh - 176px);object-fit:contain;border-radius:18px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
-.lb-fig figcaption{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;text-align:center;font-size:1.05rem}
-.lb-n{opacity:.7;font-weight:600;font-size:.92rem}
-.lb-nav{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.4);color:var(--white);cursor:pointer;transition:background .25s,border-color .25s,color .25s}
-.lb-nav:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}
-.lb-nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-
-/* pricing */
-.pricing{background:linear-gradient(180deg,var(--white),var(--sky) 30%,var(--mist));padding:clamp(76px,10vw,140px) 0}
-.p-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:30px;margin-bottom:46px}
-.toggle{display:inline-flex;background:var(--white);padding:6px;border-radius:999px;position:relative;border:1px solid var(--line)}
-.toggle button{position:relative;z-index:1;flex:1 1 0;min-width:136px;white-space:nowrap;padding:12px 20px;border:0;background:none;color:var(--ink);font-family:var(--body);font-weight:700;font-size:1rem;cursor:pointer;border-radius:999px;transition:color .3s}
-.toggle button[aria-pressed="true"]{color:var(--white)}
-.toggle .pill{position:absolute;top:6px;bottom:6px;left:6px;width:calc(50% - 6px);background:var(--ink);border-radius:999px;transition:transform .45s var(--ease)}
-.toggle[data-on="buddy"] .pill{transform:translateX(100%)}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;perspective:1200px}
-.card{position:relative;background:var(--white);border:1px solid var(--line);border-radius:26px;padding:28px 24px 26px;display:flex;flex-direction:column;min-height:420px;transition:transform .35s var(--ease),box-shadow .35s;box-shadow:0 14px 36px rgba(23,32,46,.09)}
-.card:hover{box-shadow:0 26px 54px rgba(23,32,46,.16)}
-.card h3{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:2rem;line-height:.95}
-.card .tag{font-size:.85rem;font-weight:700;color:var(--lagoon);margin-bottom:10px;min-height:1.3em}
-.price{margin:22px 0 4px;font-family:var(--display);font-weight:900;font-size:4.4rem;line-height:.9;display:flex;align-items:flex-start;gap:2px}
-.price sup,.price small{font-size:1.8rem;margin-top:6px}
-.per{font-weight:700;color:var(--muted);font-size:.95rem}
-.card ul{list-style:none;margin:20px 0 24px;display:grid;gap:9px;font-size:.95rem;font-weight:500}
-.card li{display:flex;gap:10px}
-.card li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:var(--lagoon) url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'><path d='M5 10.5l3.2 3.2L15 6.8' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/></svg>") center/contain no-repeat}
-.card .btn{margin-top:auto;width:100%;background:var(--white);border-color:var(--ink)}
-.card .btn:hover{background:var(--gold);border-color:var(--gold)}
-.card.hot{border:3px solid var(--sun);transform:translateY(-14px);box-shadow:0 28px 60px rgba(255,138,31,.22)}
-.card.hot .tag{color:var(--flame)}
-.card.hot .btn{background:var(--sun);border-color:var(--sun)}
-.badge{position:absolute;top:-16px;right:18px;background:var(--ink);color:var(--white);font-weight:800;font-size:.85rem;padding:7px 14px;border-radius:999px;animation:bob 2.4s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-4px)}}
-.grid.swap .card{animation:pop .55s var(--ease) both}
-.grid.swap .card:nth-child(2){animation-delay:.06s}.grid.swap .card:nth-child(3){animation-delay:.12s}.grid.swap .card:nth-child(4){animation-delay:.18s}
-@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.96)}}
-.short{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.pass{background:var(--white);border:2px dashed #c9d5de;border-radius:26px;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.pass h3{font-family:var(--display);font-weight:900;font-size:2rem;text-transform:uppercase;line-height:1}
-.pass p{font-size:.92rem;color:var(--muted);max-width:320px;margin-top:4px}
-.pass .pp{font-family:var(--display);font-weight:900;font-size:3.4rem;color:var(--flame);line-height:1}
-.pass .pnote{font-size:.78rem;font-weight:700;color:var(--muted);margin-top:4px}
-.fine{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;color:var(--muted);font-size:.92rem;font-weight:500}
-.fine div{border-top:3px solid var(--gold);padding-top:12px}
-.fine b{display:block;font-size:1rem;margin-bottom:2px;color:var(--ink)}
-.src{margin-top:26px;color:var(--muted);font-size:.82rem}
-
-/* buddy */
-.buddy{background:var(--aqua);overflow:hidden}
-.buddy .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-.buddy .lede{margin-top:26px}
-.buddy ul{margin:28px 0 34px;list-style:none;display:grid;gap:12px;font-weight:600}
-.buddy li{display:flex;gap:12px}
-.buddy li::before{content:"+";font-family:var(--display);font-weight:900;font-size:1.6rem;line-height:1;color:var(--flame)}
-.duo{position:relative;height:420px}
-.ring{position:absolute;border-radius:50%;border:16px solid var(--lagoon);width:min(300px,62vw);aspect-ratio:1;top:50%;will-change:transform}
-.ring.a{left:4%;margin-top:-150px}
-.ring.b{right:4%;margin-top:-150px;border-color:var(--sun);background:rgba(255,255,255,.45)}
-.duo .plus{position:absolute;inset:0;display:grid;place-content:center}
-.duo .plus span{background:var(--white);color:var(--ink);width:110px;height:110px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:900;font-size:4rem;padding-bottom:6px;position:relative;z-index:2;box-shadow:0 14px 34px rgba(23,32,46,.16)}
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font-weight:700;font-size:1.1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brass);font-size:1.5rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{color:var(--dim);padding:0 0 20px;max-width:620px}
 
 /* visit */
-.visit .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;align-items:stretch}
-.visit address{font-style:normal;font-family:var(--display);font-weight:800;font-size:clamp(2rem,4vw,3rem);line-height:1.02;text-transform:uppercase;margin:26px 0 8px}
-.visit .sub{color:var(--muted);font-weight:500;margin-bottom:30px}
-.social{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.visit{background:var(--panel)}
+.visit .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:stretch}
+.visit address{font:800 clamp(2rem,4vw,3rem)/1.02 var(--display);font-style:normal;text-transform:uppercase;margin:26px 0 8px}
+.visit .sub{color:var(--dim);margin-bottom:24px}
+.social{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
 .social svg{width:20px;height:20px;fill:currentColor}
-.map{border-radius:30px;overflow:hidden;min-height:420px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(23,32,46,.14);position:relative}
+.map{position:relative;min-height:400px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--raised)}
 .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+footer{padding:34px 0 44px;color:var(--dim);font-size:.92rem;border-top:1px solid var(--line)}
 
-.foot{background:var(--mist);position:relative;z-index:1;border-top:1px solid var(--line)}
-.big-word{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(5rem,26vw,24rem);line-height:.85;text-align:center;color:#dfe9ee;white-space:nowrap;overflow:hidden;padding-top:34px}
-footer{padding:26px 0 44px;font-size:.92rem;color:var(--muted)}
+/* lightbox */
+body.lb-open{overflow:hidden}
+.lb{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;background:transparent;color:var(--text);overflow:hidden}
+.lb::backdrop{background:rgba(5,7,11,.96)}
+.lb[open]{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;padding:76px 14px 20px}
+.lb-x{position:absolute;top:16px;right:16px}
+.lb-fig{display:grid;gap:14px;justify-items:center;min-width:0}
+.lb-fig img{max-width:100%;max-height:calc(100svh - 176px);object-fit:contain;border-radius:14px;touch-action:pan-y;user-select:none}
+.lb-fig figcaption{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;text-align:center}
+.lb-n{color:var(--dim)}
+.lb-nav{width:52px;height:52px;border-radius:10px;display:grid;place-items:center;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.35);color:var(--text);cursor:pointer;font-size:1.6rem;line-height:1}
 
-/* responsive */
+.joinbar{display:none}
+
 @media (max-width:1060px){
-  .grid{grid-template-columns:repeat(2,1fr)}
-  .card.hot{transform:none}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .stat:nth-child(3){padding-left:0;border-left:0}
-  .stat:nth-child(n+3){border-top:2px solid var(--line);margin-top:20px}
+  .grid,.amen{grid-template-columns:repeat(2,1fr)}
   .mosaic{grid-template-columns:repeat(2,1fr)}
 }
-@media (max-width:820px){
-  nav.scrolled{backdrop-filter:none;background:rgba(255,255,255,.97)}
-  .links{position:fixed;inset:0 0 auto 0;flex-direction:column;padding:90px 24px 30px;background:var(--white);box-shadow:0 20px 40px rgba(23,32,46,.15);transform:translateY(-110%);visibility:hidden;transition:transform .45s var(--ease),visibility .45s;gap:20px;font-size:1.3rem}
-  .links.open{transform:none;visibility:visible}
+@media (max-width:860px){
+  .links{position:fixed;inset:0 0 auto 0;flex-direction:column;padding:80px 24px 30px;background:var(--wall);border-bottom:1px solid var(--line);gap:20px;font-size:1.25rem;visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s}
+  .links.open{visibility:visible;opacity:1}
   #menu{display:block;position:relative;z-index:95}
-  .hero-inner{grid-template-columns:1fr;gap:54px}
-  .tour{width:min(330px,76vw)}
-  .dial-in,.buddy .wrap,.visit .wrap{grid-template-columns:1fr}
-  .dial-in{gap:20px;text-align:center}
-  .dial .lede{margin-inline:auto}
-  .dial h2{font-size:clamp(2.4rem,11vw,3.6rem)}
-  .clock{width:min(70vw,38svh)}
+  .hero-grid,.split,.faq .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}
+  .hero-grid{gap:44px;min-height:0}
+  .facts ul{grid-template-columns:repeat(2,1fr)}
+  .facts li:nth-child(3){border-left:0}
+  .facts li:nth-child(n+3){border-top:1px solid var(--line)}
   .short,.fine{grid-template-columns:1fr}
-  .duo{height:300px}
-}
-@media (max-width:760px){
-  .mosaic{gap:12px}
-  .shot .frame{border-radius:16px}
-  .lb[open]{grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) auto;padding-top:68px}
+  .joinbar{display:grid;grid-template-columns:1fr 1.3fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:80;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(10,13,20,.97);border-top:1px solid var(--line);transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}
+  .joinbar.show{transform:none;visibility:visible}
+  footer{padding-bottom:110px}
+  .lb[open]{grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) auto}
   .lb-fig{grid-column:1/-1;grid-row:1}
-  .lb-fig img{max-height:calc(100vh - 230px);max-height:calc(100svh - 230px)}
-  .lb-nav{grid-row:2;grid-column:1;justify-self:start}
+  .lb-nav{grid-row:2}
   .lb-nav.next{grid-column:2;justify-self:end}
 }
 @media (max-width:560px){
+  .hex{width:300px;top:-60px;right:-90px;opacity:.3}
   .grid{grid-template-columns:1fr}
-  .card{min-height:0}
-  .marquee div{font-size:1.6rem}
-  .toggle button{min-width:128px}
+  .amen{grid-template-columns:1fr 1fr;gap:10px}
+  .amen figcaption{padding:12px}
+  .amen h3{font-size:1.4rem}
+  .amen p{font-size:.84rem}
+  .mosaic{gap:10px}
 }
-@media (prefers-reduced-motion:reduce){
-  *{animation:none!important;transition:none!important}
-  /* keep the marquee scrolling for reduced-motion users, but much slower */
-  .marquee div{animation:slide 90s linear infinite!important}
-  html{scroll-behavior:auto}
-  .rv,.mask>span,.hero h1 .row>span{opacity:1;transform:none}
-}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div id="bar"></div>
 
 <nav id="nav">
   <div class="wrap">
     <a href="#top" class="logo" aria-label="Paradise Gym home"><i></i>Paradise Gym</a>
-    <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
     <div class="links" id="links">
-      <a href="#open">24/7</a>
-      <a href="#gallery">Gallery</a>
+      <a href="#renovated">What's new</a>
+      <a href="#gallery">The floor</a>
       <a href="#pricing">Pricing</a>
-      <a href="#buddy">Buddy Pass</a>
+      <a href="#faq">FAQ</a>
       <a href="#visit">Visit</a>
-      <a class="btn" href="https://paradisegym.gymmasteronline.com" target="_blank" rel="noopener">Join now</a>
+      <a class="btn" href="#pricing">Join now</a>
     </div>
   </div>
 </nav>
 
+<main>
 <header class="hero" id="top">
-  <svg class="palms" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true">
-    <path fill="currentColor" d="M0 300V230c60-10 90-40 140-34 40 5 60 30 110 28 60-3 80-50 150-48 70 2 90 36 160 40 80 4 100-26 170-24 80 2 110 34 190 32 90-2 110-44 190-42 70 2 110 28 170 26 60-2 90-22 160-20v112z"/>
-    <g fill="currentColor">
-      <path d="M210 300c4-70 6-130 22-190h8c-10 60-14 120-14 190z"/>
-      <path d="M236 112c-40-30-90-30-130-6 44-6 86 0 130 6zm0 0c-30-44-80-62-128-50 46 6 90 24 128 50zm0 0c4-52 34-92 84-106-26 40-50 74-84 106zm0 0c40-26 92-26 130 2-44-4-88-6-130-2zm0 0c-4 44-30 76-66 96 16-36 34-66 66-96z"/>
-      <path d="M1180 300c-2-60-6-110-20-160h-8c8 50 12 100 12 160z"/>
-      <path d="M1156 142c34-26 78-28 116-6-40-4-78 0-116 6zm0 0c28-40 72-56 114-46-42 6-80 22-114 46zm0 0c-6-46-34-80-78-92 24 36 44 64 78 92zm0 0c-36-22-84-22-118 2 40-4 78-6 118-2zm0 0c2 40 26 68 58 86-14-32-30-58-58-86z"/>
-    </g>
-  </svg>
-  <div class="wrap hero-inner">
+  <svg class="hex" viewBox="0 0 520 320" aria-hidden="true"><path d="M132 66L101 120L39 120L8 66L39 12L101 12Z"/><path d="M232 124L201 177L139 177L108 124L139 70L201 70Z"/><path d="M232 239L201 293L139 293L108 239L139 185L201 185Z"/><path d="M332 66L301 120L239 120L208 66L239 12L301 12Z"/><path d="M432 124L401 177L339 177L308 124L339 70L401 70Z"/><path d="M432 239L401 293L339 293L308 239L339 185L401 185Z"/><path d="M532 66L501 120L439 120L408 66L439 12L501 12Z"/><path d="M332 181L301 235L239 235L208 181L239 128L301 128Z"/></svg>
+  <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Open 24/7 in San Dimas, CA</span>
-      <h1 class="display" aria-label="Paradise Gym">
-        <span class="row"><span>Paradise</span></span>
-        <span class="row"><span>Gym</span></span>
-      </h1>
-      <p>Your 24/7 gym with 20+ elite personal trainers. No signup fee, flexible memberships and Buddy Pass plans that let you bring a friend every visit.</p>
+      <p class="kicker">Newly renovated in San Dimas</p>
+      <h1>Train hard. <em>Recover in paradise.</em></h1>
+      <p class="lede">A 24/7 gym with 20+ elite personal trainers, a fresh recovery and shower area and a full floor of iron at 1034 Arrow Hwy.</p>
+      <div class="offer">
+        <strong>$54.99<small>/mo</small></strong>
+        <span>With a 12-month commitment. $0 signup, $49.99 annual facility fee.</span>
+      </div>
       <div class="cta-row">
-        <a class="btn" href="#pricing">See pricing</a>
-        <a class="btn ghost" href="#visit">Find us</a>
+        <a class="btn" href="#pricing">Choose your plan</a>
+        <a class="btn ghost" href="https://paradisegym.gymmasteronline.com/portal/signup/details/f982b625ee934128fbfaff60c5b52a7a?companyid=2&amp;utm_medium=referral&amp;utm_source=website" target="_blank" rel="noopener">Try a day for $35</a>
       </div>
     </div>
-    <div class="tour">
-      <video id="tour" src="media/gym-tour.mp4" poster="media/gym-tour-poster.jpg" muted loop playsinline preload="metadata" width="720" height="1280" aria-label="Video walkthrough of the Paradise Gym floor, murals and lounge"></video>
+    <div class="screen">
+      <span class="tag">New renovation</span>
+      <video id="reno" src="media/renovation.mp4" poster="media/renovation-poster.jpg" muted loop playsinline preload="metadata" width="720" height="1280" aria-label="Video of the renovated sauna cabins, mirrors, sinks and rain showers"></video>
       <div class="vbar">
-        <button class="vbtn" type="button" id="vplay">Play</button>
-        <button class="vbtn" type="button" id="vsound" aria-pressed="false">Sound on</button>
+        <button class="vbtn" type="button" data-play="reno">Play</button>
+        <button class="vbtn" type="button" data-sound="reno">Sound on</button>
       </div>
     </div>
   </div>
 </header>
 
-<div class="marquee-wrap">
-<div class="marquee" aria-hidden="true">
-  <div>
-    <span>Open 24/7</span><b>✺</b><span>No signup fee</span><b>✺</b><span>Day pass $35</span><b>✺</b><span>Bring a buddy</span><b>✺</b><span>San Dimas, CA</span><b>✺</b>
-    <span>Open 24/7</span><b>✺</b><span>No signup fee</span><b>✺</b><span>Day pass $35</span><b>✺</b><span>Bring a buddy</span><b>✺</b><span>San Dimas, CA</span><b>✺</b>
-    <span>Open 24/7</span><b>✺</b><span>No signup fee</span><b>✺</b><span>Day pass $35</span><b>✺</b><span>Bring a buddy</span><b>✺</b><span>San Dimas, CA</span><b>✺</b>
-    <span>Open 24/7</span><b>✺</b><span>No signup fee</span><b>✺</b><span>Day pass $35</span><b>✺</b><span>Bring a buddy</span><b>✺</b><span>San Dimas, CA</span><b>✺</b>
-  </div>
-</div>
+<div class="facts">
+  <ul class="wrap">
+    <li><b>24/7</b><span>Member access</span></li>
+    <li><b>$0</b><span>Signup fee</span></li>
+    <li><b>20+</b><span>Personal trainers</span></li>
+    <li><b>$35</b><span>Day pass</span></li>
+  </ul>
 </div>
 
-<section class="pad" id="why">
+<section class="pad" id="renovated">
   <div class="wrap">
-    <h2 class="display"><span class="mask"><span>Train when</span></span><span class="mask" style="--d:.12s"><span>life lets you.</span></span></h2>
-    <p class="lede rv" style="margin-top:30px">Early shift, late shift or a 2 AM burst of motivation. Paradise Gym is open around the clock, and every plan is built to stay out of your way.</p>
-    <div class="stats">
-      <div class="stat rv"><div class="n"><span data-count="24">0</span>/7</div><p>Gym access on every membership</p></div>
-      <div class="stat rv" style="--d:.08s"><div class="n">$<span data-count="0">0</span></div><p>Signup fee on every plan</p></div>
-      <div class="stat rv" style="--d:.16s"><div class="n"><span data-count="20">0</span>+</div><p>Elite personal trainers</p></div>
-      <div class="stat rv" style="--d:.24s"><div class="n">$<span data-count="35">0</span></div><p>Day pass, no commitment</p></div>
+    <div class="head">
+      <p class="kicker">What's new</p>
+      <h2>Fresh off the renovation.</h2>
+      <p class="lede">Finish your last set, then stick around.</p>
+    </div>
+    <div class="amen">
+      <figure><img src="images/reno-sauna.webp" width="720" height="900" loading="lazy" alt="Wood-framed sauna cabins with glass doors under hexagon ceiling lights, beside a bench and palm plants."><figcaption><h3>Sauna cabins</h3><p>Wood and glass cabins under the new hex lighting.</p></figcaption></figure>
+      <figure><img src="images/reno-vanity.webp" width="720" height="900" loading="lazy" alt="A large backlit mirror on a wood slat wall above a black stone counter with sinks and brass faucets."><figcaption><h3>Vanity</h3><p>Backlit mirrors, stone counters and brass fixtures.</p></figcaption></figure>
+      <figure><img src="images/reno-shower.webp" width="720" height="900" loading="lazy" alt="A square rain shower head running in a dark tiled shower."><figcaption><h3>Rain showers</h3><p>Rinse off and head straight to work or class.</p></figcaption></figure>
+      <figure><img src="images/reno-mirror.webp" width="720" height="900" loading="lazy" alt="A wide mirror set into a wood slat wall with warm amber backlighting."><figcaption><h3>Mirror wall</h3><p>Warm backlight on wood slats. Bring your progress pics.</p></figcaption></figure>
+    </div>
+    <div class="center-cta">
+      <a class="btn" href="#pricing">See memberships</a>
+      <a class="btn ghost" href="https://paradisegym.gymmasteronline.com/portal/signup/details/f982b625ee934128fbfaff60c5b52a7a?companyid=2&amp;utm_medium=referral&amp;utm_source=website" target="_blank" rel="noopener">See it with a day pass</a>
     </div>
   </div>
 </section>
 
-<section class="dial" id="open" aria-label="A day at Paradise Gym">
-  <div class="dial-stick">
-    <div class="dial-bg" id="dialbg"></div>
-    <div class="dial-in">
+<section class="pad floor" id="gallery">
+  <div class="wrap">
+    <div class="split">
       <div>
-        <h2 class="display">Midnight.<br>Sunrise.<br>Sunset.<br>Always open.</h2>
-        <p class="lede" style="margin-top:26px">Keep scrolling and watch a full day go by. The doors at 1034 Arrow Hwy work the same at every hour.</p>
+        <p class="kicker">The floor</p>
+        <h2>Iron for every body part.</h2>
+        <p class="lede">Plate-loaded machines, racks, cables and benches with room to move.</p>
+        <ul class="gear">
+          <li>Dumbbells <span>Racks that include 150 lb pairs</span></li>
+          <li>Glutes <span>Booty Builder hip thrust</span></li>
+          <li>Smith <span>Dual Smith machine</span></li>
+          <li>Progress <span>InBody 270 body composition scanner</span></li>
+          <li>Coaching <span>20+ personal trainers</span></li>
+          <li>Lounge <span>Couches and big-screen TV</span></li>
+        </ul>
       </div>
-      <div class="clock">
-        <svg viewBox="0 0 400 400" aria-hidden="true">
-          <circle cx="200" cy="200" r="170" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="3"/>
-          <g id="ticks"></g>
-          <circle cx="200" cy="200" r="170" fill="none" stroke="#ff8a1f" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100" id="arc" transform="rotate(-90 200 200)"/>
-          <g id="orb"><circle r="22" fill="#5a62c9" cx="200" cy="30"/><circle r="34" fill="#ff9d1c" fill-opacity=".22" cx="200" cy="30"/></g>
-        </svg>
-        <div class="time"><b id="clk">12:00 AM</b><span id="cap">Before the city wakes up</span></div>
+      <div class="screen">
+        <video id="tour" src="media/gym-tour.mp4" poster="media/gym-tour-poster.jpg" muted loop playsinline preload="none" width="720" height="1280" aria-label="Video walkthrough of the gym floor, murals and lounge"></video>
+        <div class="vbar">
+          <button class="vbtn" type="button" data-play="tour">Play</button>
+          <button class="vbtn" type="button" data-sound="tour">Sound on</button>
+        </div>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="pad gallery" id="gallery" aria-labelledby="g-title">
-  <div class="wrap">
-    <div class="g-head">
-      <h2 class="display" id="g-title"><span class="mask"><span>Take a look</span></span><span class="mask" style="--d:.12s"><span>inside.</span></span></h2>
-      <p class="lede rv" style="--d:.08s">The floor, the walls and the machines at 1034 Arrow Hwy. Select any photo to enlarge it.</p>
-    </div>
-    <div class="mosaic rv" style="--d:.05s">
+    <div class="mosaic">
       <button class="shot" type="button" data-full="images/mural-california.webp" data-cap="California on the wall" aria-label="View larger: California on the wall">
-        <span class="frame">
-          <img src="images/mural-california-sm.webp" width="640" height="1138" loading="lazy" decoding="async" alt="A Tupac mural under a California road sign, beside a black and gold floor and the Paradise Gym wall lettering." style="object-position:50% 20%">
+        <img src="images/mural-california-sm.webp" width="640" height="1138" loading="lazy" decoding="async" alt="A Tupac mural under a California road sign, beside a black and gold floor and the Paradise Gym wall lettering." style="object-position:50% 20%">
           <span class="cap">California on the wall</span>
-        </span>
       </button>
       <button class="shot" type="button" data-full="images/wall-logo.webp" data-cap="The Paradise wall" aria-label="View larger: The Paradise wall">
-        <span class="frame">
-          <img src="images/wall-logo-sm.webp" width="640" height="853" loading="lazy" decoding="async" alt="Paradise Gym painted in large gold script with palm trees, on a black block wall behind benches and racks.">
+        <img src="images/wall-logo-sm.webp" width="640" height="853" loading="lazy" decoding="async" alt="Paradise Gym painted in large gold script with palm trees, on a black block wall behind benches and racks.">
           <span class="cap">The Paradise wall</span>
-        </span>
       </button>
       <button class="shot" type="button" data-full="images/dumbbells-mural.webp" data-cap="Dumbbells and benches" aria-label="View larger: Dumbbells and benches">
-        <span class="frame">
-          <img src="images/dumbbells-mural-sm.webp" width="640" height="853" loading="lazy" decoding="async" alt="Rows of dumbbells and adjustable benches facing a mural of a shouting, muscular lifter ringed by gold weight plates.">
+        <img src="images/dumbbells-mural-sm.webp" width="640" height="853" loading="lazy" decoding="async" alt="Rows of dumbbells and adjustable benches facing a mural of a shouting, muscular lifter ringed by gold weight plates.">
           <span class="cap">Dumbbells and benches</span>
-        </span>
       </button>
       <button class="shot" type="button" data-full="images/main-floor.webp" data-cap="The main floor" aria-label="View larger: The main floor">
-        <span class="frame">
-          <img src="images/main-floor-sm.webp" width="640" height="853" loading="lazy" decoding="async" alt="A wide view of the main floor through a cable crossover, with plate-loaded machines and the Paradise Gym wall.">
+        <img src="images/main-floor-sm.webp" width="640" height="853" loading="lazy" decoding="async" alt="A wide view of the main floor through a cable crossover, with plate-loaded machines and the Paradise Gym wall.">
           <span class="cap">The main floor</span>
-        </span>
       </button>
       <button class="shot" type="button" data-full="images/booty-builder.webp" data-cap="Booty Builder hip thrust" aria-label="View larger: Booty Builder hip thrust">
-        <span class="frame">
-          <img src="images/booty-builder-sm.webp" width="640" height="853" loading="lazy" decoding="async" alt="A Booty Builder hip thrust machine in front of the Paradise wall lettering.">
+        <img src="images/booty-builder-sm.webp" width="640" height="853" loading="lazy" decoding="async" alt="A Booty Builder hip thrust machine in front of the Paradise wall lettering.">
           <span class="cap">Booty Builder hip thrust</span>
-        </span>
       </button>
       <button class="shot" type="button" data-full="images/chest-press.webp" data-cap="Plate-loaded chest press" aria-label="View larger: Plate-loaded chest press">
-        <span class="frame">
-          <img src="images/chest-press-sm.webp" width="640" height="853" loading="lazy" decoding="async" alt="A plate-loaded chest press machine in the middle of the gym floor.">
+        <img src="images/chest-press-sm.webp" width="640" height="853" loading="lazy" decoding="async" alt="A plate-loaded chest press machine in the middle of the gym floor.">
           <span class="cap">Plate-loaded chest press</span>
-        </span>
       </button>
       <button class="shot" type="button" data-full="images/smith-machine.webp" data-cap="Dual Smith machine" aria-label="View larger: Dual Smith machine">
-        <span class="frame">
-          <img src="images/smith-machine-sm.webp" width="640" height="853" loading="lazy" decoding="async" alt="A dual Smith machine with an incline bench.">
+        <img src="images/smith-machine-sm.webp" width="640" height="853" loading="lazy" decoding="async" alt="A dual Smith machine with an incline bench.">
           <span class="cap">Dual Smith machine</span>
-        </span>
       </button>
       <button class="shot" type="button" data-full="images/inbody-scanner.webp" data-cap="InBody 270 body scan" aria-label="View larger: InBody 270 body scan">
-        <span class="frame">
-          <img src="images/inbody-scanner-sm.webp" width="640" height="853" loading="lazy" decoding="async" alt="An InBody 270 body composition scanner overlooking the gym floor.">
+        <img src="images/inbody-scanner-sm.webp" width="640" height="853" loading="lazy" decoding="async" alt="An InBody 270 body composition scanner overlooking the gym floor.">
           <span class="cap">InBody 270 body scan</span>
-        </span>
       </button>
     </div>
   </div>
 </section>
 
-<section class="pricing" id="pricing">
+<section class="pad pricing" id="pricing">
   <div class="wrap">
     <div class="p-head">
       <div>
-        <h2 class="display"><span class="mask"><span>Pick your</span></span><span class="mask" style="--d:.12s"><span>membership.</span></span></h2>
-        <p class="lede rv" style="margin-top:22px">Every plan includes 24/7 access and no signup fee. Choose solo or bring a buddy.</p>
+        <p class="kicker">Memberships</p>
+        <h2>Pick your plan.</h2>
+        <p class="lede">Every plan includes 24/7 access and no signup fee.</p>
       </div>
-      <div class="toggle rv" id="toggle" data-on="single" role="group" aria-label="Membership type">
-        <span class="pill"></span>
+      <div class="toggle" id="toggle" role="group" aria-label="Membership type">
         <button type="button" aria-pressed="true" data-v="single">Single</button>
         <button type="button" aria-pressed="false" data-v="buddy">Buddy Pass</button>
       </div>
     </div>
-
     <div class="grid" id="plans"></div>
-
     <div class="short">
-      <div class="pass rv">
+      <div class="pass">
         <div><h3>Day Pass</h3><p>Must be used day of purchase. Non-transferable and non-refundable.</p></div>
-        <div style="text-align:right"><div class="pp">$35</div><div class="pnote">Paid once &middot; fixed term</div><a class="btn" style="margin-top:10px;padding:10px 20px" href="https://paradisegym.gymmasteronline.com/portal/signup/details/f982b625ee934128fbfaff60c5b52a7a?companyid=2&amp;utm_medium=referral&amp;utm_source=website" target="_blank" rel="noopener" aria-label="Get the Day Pass">Get it</a></div>
+        <div><div class="pp">$35</div><a class="btn" href="https://paradisegym.gymmasteronline.com/portal/signup/details/f982b625ee934128fbfaff60c5b52a7a?companyid=2&amp;utm_medium=referral&amp;utm_source=website" target="_blank" rel="noopener" aria-label="Get the Day Pass">Get it</a></div>
       </div>
-      <div class="pass rv" style="--d:.1s">
+      <div class="pass">
         <div><h3>One Week Pass</h3><p>7 consecutive days for one person. No guests. Expires on its own, no cancelling needed.</p></div>
-        <div style="text-align:right"><div class="pp">$79.99</div><div class="pnote">Paid once &middot; fixed term</div><a class="btn" style="margin-top:10px;padding:10px 20px" href="https://paradisegym.gymmasteronline.com/portal/signup/details/28442afdbc3132df8c12f412e4c5d462?companyid=2" target="_blank" rel="noopener" aria-label="Get the One Week Pass">Get it</a></div>
+        <div><div class="pp">$79.99</div><a class="btn" href="https://paradisegym.gymmasteronline.com/portal/signup/details/28442afdbc3132df8c12f412e4c5d462?companyid=2" target="_blank" rel="noopener" aria-label="Get the One Week Pass">Get it</a></div>
       </div>
     </div>
-
+    <div class="buddy">
+      <div>
+        <h3>Bring your gym partner.</h3>
+        <p>On monthly plans, $20 more a month lets you bring one guest on every visit. You need to be there for your guest to get in.</p>
+      </div>
+      <button class="btn" type="button" id="buddyjump">See Buddy prices</button>
+    </div>
     <div class="fine">
-      <div class="rv"><b>Annual facility fee</b>Monthly plans have a $49.99 fee, charged 2 weeks after enrollment and once a year after. It is already included in Paid in Full and 6-month prices.</div>
-      <div class="rv" style="--d:.08s"><b>After 12 months</b>The 12-month commitment rolls into month-to-month with no contract. Cancel anytime with 30 days notice.</div>
-      <div class="rv" style="--d:.16s"><b>Buddy Pass rules</b>This is not a shared membership. The primary member must be there for the guest to enter.</div>
+      <div><b>Annual facility fee</b>Monthly plans have a $49.99 fee, charged 2 weeks after enrollment and once a year after. It is already included in Paid in Full and 6-month prices.</div>
+      <div><b>After 12 months</b>The 12-month commitment rolls into month-to-month with no contract. Cancel anytime with 30 days notice.</div>
+      <div><b>Buddy Pass rules</b>This is not a shared membership. The primary member must be there for the guest to enter.</div>
     </div>
     <p class="src">Prices as listed on the Paradise Gym membership page. Confirm current pricing when you sign up.</p>
   </div>
 </section>
 
-<section class="pad buddy" id="buddy">
+<section class="pad faq" id="faq">
   <div class="wrap">
     <div>
-      <h2 class="display"><span class="mask"><span>Two is</span></span><span class="mask" style="--d:.12s"><span>better.</span></span></h2>
-      <p class="lede rv">The Buddy Pass lets you bring one guest on every visit, so you always have a spotter, a partner or a ride.</p>
-      <ul class="rv" style="--d:.1s">
-        <li>One guest per visit, any time of day</li>
-        <li>Same 24/7 access and no signup fee</li>
-        <li>Available monthly, 6-month or paid in full</li>
-      </ul>
-      <a class="btn dark rv" style="--d:.2s" href="#pricing" id="buddyjump">See Buddy prices</a>
+      <p class="kicker">Before you join</p>
+      <h2>Quick answers.</h2>
     </div>
-    <div class="duo" aria-hidden="true">
-      <div class="ring a" id="ra"></div>
-      <div class="ring b" id="rb"></div>
-      <div class="plus"><span>+1</span></div>
+    <div>
+      <details><summary>Are you really open 24/7?</summary><p>Yes. The gym is open 24 hours for members.</p></details>
+      <details><summary>Can I try it before joining?</summary><p>Yes. A Day Pass is $35 and has to be used the day you buy it. A One Week Pass is $79.99 for 7 consecutive days for one person.</p></details>
+      <details><summary>What fees should I expect?</summary><p>There is no signup fee. Monthly plans have a $49.99 annual facility fee, first charged 2 weeks after you enroll.</p></details>
+      <details><summary>How do I cancel?</summary><p>Month-to-month plans need 30 days notice. The 12-month plan turns into month-to-month after the first year, and then 30 days notice applies.</p></details>
+      <details><summary>Can I bring a friend?</summary><p>With a Buddy Pass plan you can bring one guest on every visit, as long as you are there too.</p></details>
     </div>
   </div>
 </section>
@@ -470,39 +404,40 @@ footer{padding:26px 0 44px;font-size:.92rem;color:var(--muted)}
 <section class="pad visit" id="visit">
   <div class="wrap">
     <div>
-      <h2 class="display"><span class="mask"><span>Come see</span></span><span class="mask" style="--d:.12s"><span>paradise.</span></span></h2>
+      <h2>Come see paradise. </h2>
       <address class="rv">1034 Arrow Hwy<br>San Dimas, CA</address>
-      <p class="sub rv" style="--d:.06s">Open 24 hours for members.</p>
-      <div class="cta-row rv" style="--d:.1s">
+      <p class="sub">Open 24 hours for members.</p>
+      <div class="cta-row">
         <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Paradise+Gym+1034+Arrow+Hwy+San+Dimas+CA" target="_blank" rel="noopener">Get directions</a>
         <a class="btn ghost" href="https://paradisegym.gymmasteronline.com/portal/login" target="_blank" rel="noopener">Member login</a>
       </div>
-      <div class="social rv" style="--d:.16s">
+      <div class="social">
         <a class="btn ghost" href="https://www.instagram.com/paradisegym__" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 7.2A4.8 4.8 0 1 0 12 16.8 4.8 4.8 0 0 0 12 7.2zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2zM17.3 6.1a1.1 1.1 0 1 0 0 2.200 1.1 1.1 0 0 0 0-2.200zM12 2.4c-2.600 0-2.900 0-3.900.1-1 0-1.700.2-2.300.4-.6.2-1.200.6-1.700 1.100S3.300 5.100 3 5.700c-.2.600-.4 1.300-.4 2.300C2.400 9 2.400 9.400 2.400 12s0 2.900.1 3.900c0 1 .2 1.700.4 2.300.2.600.6 1.200 1.100 1.700s1.100.9 1.700 1.100c.6.200 1.300.4 2.300.4 1 .1 1.300.1 3.900.1s2.900 0 3.900-.1c1 0 1.700-.2 2.300-.4.600-.2 1.200-.6 1.700-1.100s.9-1.100 1.100-1.700c.2-.6.4-1.300.4-2.300.1-1 .1-1.300.1-3.900s0-2.900-.1-3.900c0-1-.2-1.700-.4-2.300-.2-.6-.6-1.200-1.100-1.700s-1.100-.9-1.700-1.100c-.6-.2-1.300-.4-2.300-.4-1-.1-1.300-.1-3.900-.1zm0 1.700c2.500 0 2.800 0 3.800.1.900 0 1.400.2 1.800.3.400.2.700.4 1 .7.300.3.500.6.700 1 .1.300.3.800.3 1.800.1 1 .1 1.300.1 3.800s0 2.800-.1 3.800c0 .9-.2 1.400-.3 1.800-.2.400-.4.700-.7 1-.3.300-.6.500-1 .7-.3.100-.8.300-1.800.3-1 .1-1.300.1-3.800.1s-2.800 0-3.800-.1c-.9 0-1.400-.2-1.800-.3-.4-.2-.7-.4-1-.7-.3-.3-.5-.6-.7-1-.1-.3-.3-.8-.3-1.800-.1-1-.1-1.300-.1-3.800s0-2.800.1-3.800c0-.9.2-1.400.3-1.800.2-.4.4-.7.7-1 .3-.3.6-.5 1-.7.3-.1.800-.3 1.800-.3 1-.1 1.300-.1 3.800-.1z"/></svg>Instagram</a>
         <a class="btn ghost" href="https://www.facebook.com/p/Paradise-Gym-61560067927653/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.600 9.900v-7H7.900V12h2.500V9.800c0-2.500 1.500-3.900 3.800-3.900 1.100 0 2.200.2 2.200.2v2.500h-1.300c-1.200 0-1.600.8-1.600 1.600V12h2.800l-.4 2.900h-2.300v7A10 10 0 0 0 22 12z"/></svg>Facebook</a>
       </div>
     </div>
-    <div class="map rv" style="--d:.1s">
+    <div class="map">
       <iframe title="Map of Paradise Gym at 1034 Arrow Hwy, San Dimas" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Paradise+Gym+1034+Arrow+Hwy+San+Dimas+CA&output=embed"></iframe>
     </div>
   </div>
 </section>
+</main>
 
-<div class="foot">
-<div class="big-word" aria-hidden="true">Paradise</div>
-<footer>
-  <div class="wrap">© <span id="yr">2026</span> Paradise Gym. 1034 Arrow Hwy, San Dimas, CA.</div>
-</footer>
+<footer><div class="wrap">© <span id="yr">2026</span> Paradise Gym. 1034 Arrow Hwy, San Dimas, CA.</div></footer>
+
+<div class="joinbar" id="joinbar">
+  <a class="btn ghost" href="https://paradisegym.gymmasteronline.com/portal/signup/details/f982b625ee934128fbfaff60c5b52a7a?companyid=2&amp;utm_medium=referral&amp;utm_source=website" target="_blank" rel="noopener">Day pass $35</a>
+  <a class="btn" href="#pricing">See memberships</a>
 </div>
 
 <dialog class="lb" id="lb" aria-label="Photo viewer">
   <button class="btn ghost lb-x" type="button" id="lbclose">Close</button>
-  <button class="lb-nav prev" type="button" id="lbprev" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="lb-nav prev" type="button" id="lbprev" aria-label="Previous photo">&#8249;</button>
   <figure class="lb-fig">
     <img id="lbimg" alt="" draggable="false">
     <figcaption><b id="lbcap"></b><span class="lb-n" id="lbcount"></span></figcaption>
   </figure>
-  <button class="lb-nav next" type="button" id="lbnext" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  <button class="lb-nav next" type="button" id="lbnext" aria-label="Next photo">&#8250;</button>
 </dialog>
 
 <script>
@@ -511,6 +446,7 @@ footer{padding:26px 0 44px;font-size:.92rem;color:var(--muted)}
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
   $('#yr').textContent = new Date().getFullYear();
+
   const JOIN = 'https://paradisegym.gymmasteronline.com';
   /* GymMaster signup link for one plan. Pass tagged=true to mark the signup as coming from the website. */
   const UTM = '&utm_medium=referral&utm_source=website';
@@ -519,7 +455,7 @@ footer{padding:26px 0 44px;font-size:.92rem;color:var(--muted)}
   /* ---------- pricing data (from the gym's membership page) ---------- */
   const PLANS = {
     single: [
-      { name: '12-Month Commitment', tag: 'Lowest monthly rate', price: '54.99', per: 'per month', hot: true,
+      { name: '12-Month Commitment', tag: 'Lowest monthly rate', price: '54.99', per: 'per month',
         url: su('71d469d78b59d8bc70b7af17fe3434b2'),
         list: ['24/7 gym access', 'Then month-to-month, no contract', '$49.99 annual facility fee'] },
       { name: 'Month-to-Month', tag: 'Total flexibility', price: '69.99', per: 'per month',
@@ -528,12 +464,12 @@ footer{padding:26px 0 44px;font-size:.92rem;color:var(--muted)}
       { name: '6 Month Pass', tag: 'Pay once, train for 6 months', price: '324.99', per: 'every 6 months',
         url: su('2c1ae45943b817db3a41f4f7eecd99d8', true),
         list: ['24/7 gym access', 'No monthly payments', 'Annual fee included'] },
-      { name: 'Paid in Full', tag: 'About $50 a month', price: '599.89', per: 'per year',
+      { name: 'Paid in Full', tag: 'About $50 a month', price: '599.89', per: 'per year', hot: true,
         url: su('e3e25d27ea8bec2c46dccc65c6347900', true),
-        list: ['12 months of 24/7 access', 'No monthly payments', 'Annual fee included'] }
+        list: ['12 months of 24/7 access', 'Annual fee included', '$109.98 less than year one on the 12-month plan'] }
     ],
     buddy: [
-      { name: 'Buddy 12-Month', tag: 'Best monthly Buddy rate', price: '74.99', per: 'per month', hot: true,
+      { name: 'Buddy 12-Month', tag: 'Best monthly Buddy rate', price: '74.99', per: 'per month',
         url: su('18c8d50512032dfa4ce4364c63d7d9db', true),
         list: ['24/7 access plus 1 guest per visit', 'Then month-to-month, no contract', '$49.99 annual facility fee'] },
       { name: 'Buddy Month-to-Month', tag: 'Total flexibility', price: '89.99', per: 'per month',
@@ -542,161 +478,70 @@ footer{padding:26px 0 44px;font-size:.92rem;color:var(--muted)}
       { name: '6 Month Buddy', tag: 'Pay once, train for 6 months', price: '449.99', per: 'every 6 months',
         url: su('3f49541154dcf754058677ebcd1e9d3c', true),
         list: ['24/7 access plus 1 guest per visit', 'No monthly payments', 'Annual fee included'] },
-      { name: 'Buddy Paid in Full', tag: 'About $67 a month', price: '799.89', per: 'per year',
+      { name: 'Buddy Paid in Full', tag: 'About $67 a month', price: '799.89', per: 'per year', hot: true,
         url: su('455eead7fcb6827f518f13edbd865631'),
-        list: ['12 months, 1 guest per visit', 'No monthly payments', 'Annual fee included'] }
+        list: ['12 months, 1 guest per visit', 'Annual fee included', '$149.98 less than year one on Buddy 12-Month'] }
     ]
   };
-  const grid = $('#plans');
-  const toggle = $('#toggle');
-  function render(kind, animate) {
+  const grid = $('#plans'), toggle = $('#toggle');
+  function render(kind) {
     grid.innerHTML = PLANS[kind].map(p => {
       const [d, c] = p.price.split('.');
       return `<article class="card ${p.hot ? 'hot' : ''}">
         ${p.hot ? '<span class="badge">Best value</span>' : ''}
-        <div class="tag">${p.tag}</div>
+        <div class="label">${p.tag}</div>
         <h3>${p.name}</h3>
         <div class="price"><sup>$</sup>${d}<small>.${c}</small></div>
         <div class="per">${p.per}</div>
         <ul>${p.list.map(l => `<li>${l}</li>`).join('')}</ul>
-        <a class="btn" href="${(p.url || JOIN).replace(/&/g, '&amp;')}" target="_blank" rel="noopener">Join ${p.name.replace(/^Buddy /, '')}</a>
+        <a class="btn" href="${p.url.replace(/&/g, '&amp;')}" target="_blank" rel="noopener" aria-label="Join ${p.name}">Join now</a>
       </article>`;
     }).join('');
-    if (animate) { grid.classList.remove('swap'); void grid.offsetWidth; grid.classList.add('swap'); }
-    tilt();
   }
   function setKind(k) {
-    toggle.dataset.on = k;
     $$('button', toggle).forEach(b => b.setAttribute('aria-pressed', b.dataset.v === k));
-    render(k, true);
+    render(k);
   }
   $$('button', toggle).forEach(b => b.addEventListener('click', () => setKind(b.dataset.v)));
-  $('#buddyjump').addEventListener('click', () => setTimeout(() => setKind('buddy'), 500));
+  $('#buddyjump').addEventListener('click', () => { setKind('buddy'); toggle.scrollIntoView({ block: 'start' }); });
+  render('single');
 
-  /* 3D tilt on cards */
-  function tilt() {
-    if (reduce || matchMedia('(hover:none)').matches) return;
-    $$('.card', grid).forEach(c => {
-      const base = c.classList.contains('hot') ? -14 : 0;
-      c.addEventListener('mousemove', e => {
-        const r = c.getBoundingClientRect();
-        const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-        c.style.transform = `translateY(${base - 6}px) rotateY(${x * 9}deg) rotateX(${-y * 9}deg)`;
-      });
-      c.addEventListener('mouseleave', () => c.style.transform = '');
+  /* videos: play muted while on screen, one with sound at a time */
+  const vids = $$('video');
+  vids.forEach(v => {
+    const play = $(`[data-play="${v.id}"]`), sound = $(`[data-sound="${v.id}"]`);
+    let want = !reduce, visible = false;
+    const tryPlay = () => v.play().catch(() => {});
+    v.muted = true;
+    v.addEventListener('play', () => play.textContent = 'Pause');
+    v.addEventListener('pause', () => play.textContent = 'Play');
+    v.addEventListener('volumechange', () => sound.textContent = v.muted ? 'Sound on' : 'Sound off');
+    play.addEventListener('click', () => { want = v.paused; want ? tryPlay() : v.pause(); });
+    sound.addEventListener('click', () => {
+      v.muted = !v.muted;
+      if (!v.muted) { vids.forEach(o => { if (o !== v) o.muted = true; }); want = true; tryPlay(); }
     });
-  }
-  render('single', false);
+    new IntersectionObserver(([e]) => {
+      visible = e.isIntersecting;
+      if (!visible) v.pause(); else if (want) tryPlay();
+    }, { threshold: .35 }).observe(v);
+  });
 
-  /* ---------- reveal on scroll ---------- */
-  const io = new IntersectionObserver((es) => es.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); if (e.target.querySelector('[data-count]')) countUp(e.target); }
-  }), { threshold: .2, rootMargin: '0px 0px -6% 0px' });
-  $$('.rv,.mask').forEach(el => io.observe(el));
-
-  function countUp(root) {
-    $$('[data-count]', root).forEach(el => {
-      const end = +el.dataset.count; if (reduce || end === 0) { el.textContent = end; return; }
-      const t0 = performance.now(), dur = 1400;
-      (function step(t) {
-        const p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 4);
-        el.textContent = Math.round(end * e);
-        if (p < 1) requestAnimationFrame(step);
-      })(t0);
-    });
-  }
-
-  /* ---------- 24h dial ---------- */
-  const ticks = $('#ticks');
-  for (let i = 0; i < 24; i++) {
-    const a = i / 24 * Math.PI * 2, r1 = i % 6 === 0 ? 150 : 158, r2 = 166;
-    const l = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-    l.setAttribute('x1', 200 + Math.sin(a) * r1); l.setAttribute('y1', 200 - Math.cos(a) * r1);
-    l.setAttribute('x2', 200 + Math.sin(a) * r2); l.setAttribute('y2', 200 - Math.cos(a) * r2);
-    l.setAttribute('stroke', 'currentColor'); l.setAttribute('stroke-opacity', i % 6 === 0 ? .8 : .35); l.setAttribute('stroke-width', i % 6 === 0 ? 3 : 2);
-    ticks.appendChild(l);
-  }
-  const dial = $('#open'), bg = $('#dialbg'), arc = $('#arc'), orb = $('#orb'), clk = $('#clk'), cap = $('#cap');
-  const orbDot = $('#orb circle');
-  const SKY = [[212, 216, 246], [255, 224, 201], [209, 239, 252], [255, 209, 196], [212, 216, 246]];
-  const caps = [
-    [0, 4, 'Before the city wakes up'], [4, 7, 'Early birds, first in'], [7, 11, 'Morning sets'],
-    [11, 14, 'Lunch break lifts'], [14, 17, 'Afternoon grind'], [17, 20, 'After-work rush'], [20, 24, 'Late shift, still open']
-  ];
-  function updateDial() {
-    const r = dial.getBoundingClientRect();
-    const p = Math.min(Math.max(-r.top / (r.height - innerHeight), 0), 1);
-    const h = p * 23.99;
-    // sky colour: midnight lavender, sunrise peach, noon blue, sunset coral
-    const seg = Math.min(Math.floor(p * 4), 3), f = p * 4 - seg;
-    const c = SKY[seg].map((v, i) => Math.round(v + (SKY[seg + 1][i] - v) * f));
-    bg.style.background = `linear-gradient(180deg, rgb(${c}), #fff 140%)`;
-    orbDot.setAttribute('fill', h >= 6 && h < 18 ? '#ff9d1c' : '#5a62c9');
-    arc.setAttribute('stroke-dasharray', `${p * 100} 100`);
-    orb.setAttribute('transform', `rotate(${p * 360} 200 200)`);
-    const hh = Math.floor(h), mm = Math.floor((h - hh) * 60 / 5) * 5;
-    const ap = hh >= 12 ? 'PM' : 'AM', h12 = hh % 12 === 0 ? 12 : hh % 12;
-    clk.textContent = `${h12}:${String(mm).padStart(2, '0')} ${ap}`;
-    const m = caps.find(x => h >= x[0] && h < x[1]); if (m) cap.textContent = m[2];
-  }
-
-  /* ---------- scroll-linked effects ---------- */
-  const bar = $('#bar'), nav = $('#nav'), ra = $('#ra'), rb = $('#rb'), buddy = $('#buddy');
-  let tick = false;
-  function onScroll() {
-    const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
-    bar.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
-    nav.classList.toggle('scrolled', y > 40);
-    if (!reduce) {
-      const br = buddy.getBoundingClientRect();
-      const bp = Math.min(Math.max(1 - br.top / innerHeight, 0), 1.4);
-      const d = Math.max(0, 1 - bp) * 160;
-      ra.style.transform = `translateX(${-d + bp * 10}px) rotate(${bp * 40}deg)`;
-      rb.style.transform = `translateX(${d - bp * 10}px) rotate(${-bp * 40}deg)`;
-    }
-    updateDial();
-    tick = false;
-  }
-  addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  /* nav, mobile menu and join bar */
+  const nav = $('#nav'), bar = $('#joinbar'), menu = $('#menu'), links = $('#links');
+  const onScroll = () => {
+    nav.classList.toggle('scrolled', scrollY > 30);
+    const p = $('#pricing').getBoundingClientRect();
+    const inPricing = p.top < innerHeight * .6 && p.bottom > innerHeight * .4;
+    bar.classList.toggle('show', scrollY > innerHeight * .7 && !inPricing);
+  };
+  addEventListener('scroll', onScroll, { passive: true });
   addEventListener('resize', onScroll);
   onScroll();
-
-  /* ---------- video tour ---------- */
-  const vid = $('#tour'), vplay = $('#vplay'), vsound = $('#vsound');
-  let wantPlay = !reduce;   // reduced-motion visitors press Play themselves
-  const tryPlay = () => vid.play().catch(() => {});
-  vid.addEventListener('play', () => vplay.textContent = 'Pause');
-  vid.addEventListener('pause', () => vplay.textContent = 'Play');
-  vplay.addEventListener('click', () => { wantPlay = vid.paused; wantPlay ? tryPlay() : vid.pause(); });
-  vsound.addEventListener('click', () => {
-    vid.muted = !vid.muted;
-    vsound.textContent = vid.muted ? 'Sound on' : 'Sound off';
-    vsound.setAttribute('aria-pressed', !vid.muted);
-    if (!vid.muted) { wantPlay = true; tryPlay(); }
-  });
-  vid.muted = true;
-  new IntersectionObserver(([e]) => {
-    if (!e.isIntersecting) vid.pause(); else if (wantPlay) tryPlay();
-  }, { threshold: .25 }).observe(vid);
-
-  /* ---------- magnetic buttons ---------- */
-  if (!reduce && !matchMedia('(hover:none)').matches) {
-    $$('.hero .btn, .links .btn').forEach(b => {
-      b.addEventListener('mousemove', e => {
-        const r = b.getBoundingClientRect();
-        b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .22}px, ${(e.clientY - r.top - r.height / 2) * .3}px)`;
-      });
-      b.addEventListener('mouseleave', () => b.style.transform = '');
-    });
-  }
-
-  /* ---------- mobile menu ---------- */
-  const menu = $('#menu'), links = $('#links');
-  menu.addEventListener('click', () => {
-    const o = links.classList.toggle('open');
-    menu.setAttribute('aria-expanded', o); menu.textContent = o ? 'Close' : 'Menu';
-  });
-  $$('a', links).forEach(a => a.addEventListener('click', () => { links.classList.remove('open'); menu.textContent = 'Menu'; menu.setAttribute('aria-expanded', false); }));
+  const setMenu = o => { links.classList.toggle('open', o); menu.setAttribute('aria-expanded', o); menu.textContent = o ? 'Close' : 'Menu'; };
+  menu.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+  $$('a', links).forEach(a => a.addEventListener('click', () => setMenu(false)));
+  addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
   /* ---------- photo gallery lightbox ---------- */
   const shots = $$('.shot'), lb = $('#lb');
