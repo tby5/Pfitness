@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meet the Team | Paradise Gym, San Dimas CA</title>
+<meta name="description" content="Meet the owner and team at Paradise Gym, the newly renovated 24/7 gym at 1034 Arrow Hwy in San Dimas. Tap a photo to follow them on Instagram.">
+<meta property="og:title" content="Meet the team | Paradise Gym, San Dimas">
+<meta property="og:description" content="The people behind Paradise Gym. Tap a photo to follow them on Instagram.">
+<meta property="og:image" content="images/team/elsa.webp">
+<meta name="theme-color" content="#0a0d14">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 6l38 22v44L50 94 12 72V28z' fill='none' stroke='%23bfe3ff' stroke-width='10'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* colours sampled from the renovated interior */
+:root{
+  --wall:#0a0d14; --panel:#111622; --raised:#181f2e; --line:#283145;
+  --text:#f4f7fc; --dim:#aeb8ca; --led:#bfe3ff; --brass:#dda65c; --brass-deep:#865719;
+  --porcelain:#edf0f4; --ink:#10141d; --slate:#4c586c;
+  --display:'Big Shoulders Display',Impact,sans-serif;
+  --body:'Figtree',system-ui,-apple-system,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{font-family:var(--body);background:var(--wall);color:var(--text);line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--led);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:900;text-transform:uppercase;line-height:.92}
+h1{font-size:clamp(3.3rem,7.4vw,6.2rem)}
+h2{font-size:clamp(2.4rem,5vw,4rem)}
+.lede{font-size:1.08rem;color:var(--dim);max-width:520px;margin-top:12px}
+.kicker{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--led);margin-bottom:12px}
+.kicker::before{content:"";width:14px;height:16px;background:var(--led);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.pad{padding:clamp(44px,6vw,80px) 0}
+
+nav{position:fixed;inset:0 0 auto 0;z-index:90;padding:10px 0;transition:background .3s,box-shadow .3s}
+nav.scrolled{background:rgba(10,13,20,.96);box-shadow:0 1px 0 var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:900;font-size:1.6rem;text-transform:uppercase}
+.logo i{width:20px;height:23px;background:var(--led);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.links{display:flex;align-items:center;gap:26px;font-weight:600;font-size:.95rem}
+.links a:not(.btn):hover{color:var(--brass)}
+#menu{display:none;background:none;border:0;color:var(--text);font:700 1rem var(--body);cursor:pointer;padding:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:10px;font:700 1rem var(--body);background:var(--brass);color:var(--ink);border:2px solid var(--brass);cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
+.btn:hover{background:#f0bd74;border-color:#f0bd74;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--text);border-color:#55617a}
+.btn.ghost:hover{border-color:var(--led);background:rgba(191,227,255,.08)}
+.links .btn{min-height:42px;padding:8px 18px}
+
+
+.hex{position:absolute;top:-30px;right:-40px;width:min(760px,95vw);z-index:-1;fill:none;stroke:var(--led);stroke-width:4;stroke-linejoin:round;filter:drop-shadow(0 0 10px rgba(130,195,255,.85));opacity:.5}
+.links a[aria-current]{color:var(--brass)}
+.head{position:relative;overflow:hidden;isolation:isolate;padding:clamp(96px,12vw,140px) 0 clamp(28px,4vw,44px)}
+.head h1 em{font-style:normal;color:var(--brass)}
+.owner{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(8px,2vw,20px) 0 clamp(40px,6vw,72px)}
+.owner .ph{position:relative;border-radius:18px;overflow:hidden;background:var(--raised);box-shadow:0 0 0 1px var(--line),0 24px 60px rgba(0,0,0,.45);aspect-ratio:4/5}
+.owner .ph img{width:100%;height:100%;object-fit:cover}
+.owner .ph::after{content:"";position:absolute;inset:auto 0 0 0;height:34%;background:linear-gradient(0deg,rgba(5,7,11,.7),transparent);pointer-events:none}
+.owner h2{font-size:clamp(3.4rem,8vw,6.4rem)}
+.owner p.lede{max-width:460px}
+.owner .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.crew{background:var(--panel);border-block:1px solid var(--line)}
+.crew-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 28px;margin-bottom:26px}
+.crew-head .lede{margin-top:0;max-width:340px;font-size:1rem}
+.team{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.member{position:relative;display:block;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--raised);box-shadow:0 0 0 1px var(--line);transition:box-shadow .25s,transform .25s}
+.member img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.member::after{content:"";position:absolute;inset:auto 0 0 0;height:46%;background:linear-gradient(0deg,rgba(5,7,11,.94),rgba(5,7,11,.55) 55%,transparent);pointer-events:none}
+.who{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:14px;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.who b{font:900 1.9rem/.95 var(--display);text-transform:uppercase;letter-spacing:.01em}
+.ig{display:inline-flex;align-items:center;gap:6px;max-width:100%;padding:4px 10px 4px 8px;border-radius:999px;background:rgba(10,13,20,.72);border:1px solid rgba(191,227,255,.4);color:var(--led);font-weight:600;font-size:.8rem;line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ig svg{flex:none}
+.member:hover,.member:focus-visible{box-shadow:0 0 0 2px var(--brass),0 16px 36px rgba(0,0,0,.5);transform:translateY(-3px)}
+.member:hover img{transform:scale(1.04)}
+.member:hover .ig{border-color:var(--brass);color:var(--brass)}
+.join{background:var(--porcelain);color:var(--ink);text-align:center}
+.join .kicker{justify-content:center;color:var(--brass-deep)}
+.join .kicker::before{background:var(--brass-deep)}
+.join .lede{margin-inline:auto;color:var(--slate)}
+.join .cta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:24px}
+.join .btn.ghost{color:var(--ink);border-color:var(--ink)}
+.join .btn.ghost:hover{background:#fff;border-color:var(--ink)}
+footer{padding:22px 0 28px;color:var(--dim);font-size:.9rem;border-top:1px solid var(--line)}
+.foot a{margin-left:14px;font-weight:600;color:var(--text);text-decoration:underline;text-underline-offset:3px}
+.foot a:hover{color:var(--brass)}
+@media (max-width:1000px){.team{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:860px){
+  .links{position:fixed;inset:0 0 auto 0;flex-direction:column;padding:80px 24px 30px;background:var(--wall);border-bottom:1px solid var(--line);gap:20px;font-size:1.25rem;visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s}
+  .links.open{visibility:visible;opacity:1}
+  #menu{display:block;position:relative;z-index:95}
+  .owner{grid-template-columns:minmax(0,1fr);gap:22px}
+  .owner .ph{max-width:420px}
+}
+@media (max-width:640px){
+  .team{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .who{padding:10px}
+  .who b{font-size:1.5rem}
+  .ig{font-size:.72rem;padding:3px 8px 3px 6px}
+  .hex{width:300px;top:-40px;right:-90px;opacity:.3}
+  .owner .cta-row .btn{flex:1}
+  .join .cta-row .btn{flex:1 1 100%}
+}
+@media (max-width:360px){.ig svg{display:none}.ig{font-size:.66rem;padding:3px 7px}.who b{font-size:1.35rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}.member:hover,.member:hover img{transform:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="Paradise Gym home"><i></i>Paradise Gym</a>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+    <div class="links" id="links">
+      <a href="index.html#inside">Inside</a>
+      <a href="team.html" aria-current="page">Team</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="index.html#visit">Visit</a>
+      <a class="btn" href="index.html#pricing">Join now</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<header class="head" id="top">
+  <svg class="hex" viewBox="0 0 520 320" aria-hidden="true"><path d="M132 66L101 120L39 120L8 66L39 12L101 12Z"/><path d="M232 124L201 177L139 177L108 124L139 70L201 70Z"/><path d="M232 239L201 293L139 293L108 239L139 185L201 185Z"/><path d="M332 66L301 120L239 120L208 66L239 12L301 12Z"/><path d="M432 124L401 177L339 177L308 124L339 70L401 70Z"/><path d="M432 239L401 293L339 293L308 239L339 185L401 185Z"/><path d="M532 66L501 120L439 120L408 66L439 12L501 12Z"/><path d="M332 181L301 235L239 235L208 181L239 128L301 128Z"/></svg>
+  <div class="wrap">
+    <p class="kicker">The people of Paradise</p>
+    <h1>Meet the <em>team</em></h1>
+    <p class="lede">The faces behind the front desk and the floor at our San Dimas gym. Tap any photo to follow them on Instagram.</p>
+  </div>
+</header>
+
+<section class="wrap owner" aria-labelledby="owner-name">
+  <div class="ph"><img src="images/team/elsa.webp" width="800" height="1000" decoding="async" fetchpriority="high" alt="Elsa, owner of Paradise Gym, posing in front of the California mural"></div>
+  <div>
+    <p class="kicker">Meet the owner</p>
+    <h2 id="owner-name">Elsa</h2>
+    <p class="lede">Owner of Paradise Gym. Stop by 1034 Arrow Hwy and say hi.</p>
+    <div class="cta-row">
+      <a class="btn" href="index.html#pricing">See memberships</a>
+      <a class="btn ghost" href="index.html#visit">Visit us</a>
+    </div>
+  </div>
+</section>
+
+<section class="crew pad" aria-labelledby="crew-h">
+  <div class="wrap">
+    <div class="crew-head">
+      <div><p class="kicker">Follow along</p><h2 id="crew-h">The crew</h2></div>
+      <p class="lede">Tap a photo to open their Instagram in a new tab.</p>
+    </div>
+    <ul class="team">
+      <li><a class="member" href="https://www.instagram.com/devdog1103/" target="_blank" rel="noopener" aria-label="Devin on Instagram, @devdog1103 (opens in a new tab)">
+        <img src="images/team/devin.webp" width="720" height="900" loading="lazy" decoding="async" alt="Devin, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Devin</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@devdog1103</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/cyn.ba/" target="_blank" rel="noopener" aria-label="Cynthia on Instagram, @cyn.ba (opens in a new tab)">
+        <img src="images/team/cynthia.webp" width="720" height="900" loading="lazy" decoding="async" alt="Cynthia, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Cynthia</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@cyn.ba</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/_setnom_/" target="_blank" rel="noopener" aria-label="Matthew on Instagram, @_setnom_ (opens in a new tab)">
+        <img src="images/team/matthew.webp" width="720" height="900" loading="lazy" decoding="async" alt="Matthew, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Matthew</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@_setnom_</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/kayynikolefit/" target="_blank" rel="noopener" aria-label="Kalani on Instagram, @kayynikolefit (opens in a new tab)">
+        <img src="images/team/kalani.webp" width="720" height="900" loading="lazy" decoding="async" alt="Kalani, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Kalani</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@kayynikolefit</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/troy.dobis/" target="_blank" rel="noopener" aria-label="Troy on Instagram, @troy.dobis (opens in a new tab)">
+        <img src="images/team/troy.webp" width="720" height="900" loading="lazy" decoding="async" alt="Troy, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Troy</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@troy.dobis</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/sunshineefitness/" target="_blank" rel="noopener" aria-label="Liz on Instagram, @sunshineefitness (opens in a new tab)">
+        <img src="images/team/liz.webp" width="720" height="900" loading="lazy" decoding="async" alt="Liz, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Liz</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@sunshineefitness</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/bigbruce28/" target="_blank" rel="noopener" aria-label="Bruce on Instagram, @bigbruce28 (opens in a new tab)">
+        <img src="images/team/bruce.webp" width="720" height="900" loading="lazy" decoding="async" alt="Bruce, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Bruce</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@bigbruce28</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/kacy.barlow/" target="_blank" rel="noopener" aria-label="Kacy on Instagram, @kacy.barlow (opens in a new tab)">
+        <img src="images/team/kacy.webp" width="720" height="900" loading="lazy" decoding="async" alt="Kacy, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Kacy</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@kacy.barlow</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/dakotziaz/" target="_blank" rel="noopener" aria-label="Dakota on Instagram, @dakotziaz (opens in a new tab)">
+        <img src="images/team/dakota.webp" width="720" height="900" loading="lazy" decoding="async" alt="Dakota, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Dakota</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@dakotziaz</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/7lifted_fitness7/" target="_blank" rel="noopener" aria-label="Erick on Instagram, @7lifted_fitness7 (opens in a new tab)">
+        <img src="images/team/erick.webp" width="720" height="900" loading="lazy" decoding="async" alt="Erick, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Erick</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@7lifted_fitness7</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/da_vazquez/" target="_blank" rel="noopener" aria-label="David on Instagram, @da_vazquez (opens in a new tab)">
+        <img src="images/team/david.webp" width="720" height="900" loading="lazy" decoding="async" alt="David, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>David</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@da_vazquez</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/aj_ironmilitia/" target="_blank" rel="noopener" aria-label="Andrew on Instagram, @aj_ironmilitia (opens in a new tab)">
+        <img src="images/team/andrew.webp" width="720" height="900" loading="lazy" decoding="async" alt="Andrew, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Andrew</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@aj_ironmilitia</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/bigred.fitness_/" target="_blank" rel="noopener" aria-label="Sam on Instagram, @bigred.fitness_ (opens in a new tab)">
+        <img src="images/team/sam.webp" width="720" height="900" loading="lazy" decoding="async" alt="Sam, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Sam</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@bigred.fitness_</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/jerryzfit/" target="_blank" rel="noopener" aria-label="Jerry on Instagram, @jerryzfit (opens in a new tab)">
+        <img src="images/team/jerry.webp" width="720" height="900" loading="lazy" decoding="async" alt="Jerry, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Jerry</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@jerryzfit</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/omaarrivaas/" target="_blank" rel="noopener" aria-label="Omar on Instagram, @omaarrivaas (opens in a new tab)">
+        <img src="images/team/omar.webp" width="720" height="900" loading="lazy" decoding="async" alt="Omar, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Omar</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@omaarrivaas</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/adamtangtrains/" target="_blank" rel="noopener" aria-label="Adam on Instagram, @adamtangtrains (opens in a new tab)">
+        <img src="images/team/adam.webp" width="720" height="900" loading="lazy" decoding="async" alt="Adam, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Adam</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@adamtangtrains</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/big_jay23_/" target="_blank" rel="noopener" aria-label="Jay on Instagram, @big_jay23_ (opens in a new tab)">
+        <img src="images/team/jay.webp" width="720" height="900" loading="lazy" decoding="async" alt="Jay, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Jay</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@big_jay23_</span></span>
+      </a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="join pad">
+  <div class="wrap">
+    <p class="kicker">Train with us</p>
+    <h2>Come meet them</h2>
+    <p class="lede">Open 24/7 in San Dimas. No signup fee, and a day pass is $35.</p>
+    <div class="cta-row">
+      <a class="btn" href="index.html#pricing">See memberships</a>
+      <a class="btn ghost" href="https://paradisegym.gymmasteronline.com/portal/signup/details/f982b625ee934128fbfaff60c5b52a7a?companyid=2&amp;utm_medium=referral&amp;utm_source=website" target="_blank" rel="noopener">Day pass $35</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap foot">© <span id="yr">2026</span> Paradise Gym. 1034 Arrow Hwy, San Dimas, CA. <a href="index.html">Back to home</a></div></footer>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s);
+  $('#yr').textContent = new Date().getFullYear();
+  const nav = $('#nav'), menu = $('#menu'), links = $('#links');
+  const onScroll = () => nav.classList.toggle('scrolled', scrollY > 30);
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  const setMenu = o => { links.classList.toggle('open', o); menu.setAttribute('aria-expanded', o); menu.textContent = o ? 'Close' : 'Menu'; };
+  menu.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+})();
+</script>
+</body>
+</html>
