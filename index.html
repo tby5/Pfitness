@@ -51,6 +51,9 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px
 .btn.ghost{background:transparent;color:var(--text);border-color:#55617a}
 .btn.ghost:hover{border-color:var(--led);background:rgba(191,227,255,.08)}
 .links .btn{min-height:42px;padding:8px 18px}
+.login{min-height:42px;padding:8px 16px;font-size:.95rem;order:3;margin-left:-6px}
+.login .lg-s{display:none}
+nav .links{order:2;margin-left:auto}
 
 /* hero */
 .hero{position:relative;overflow:hidden;isolation:isolate}
@@ -174,7 +177,9 @@ body.lb-open{overflow:hidden}
 @media (max-width:860px){
   .links{position:fixed;inset:0 0 auto 0;flex-direction:column;padding:80px 24px 30px;background:var(--wall);border-bottom:1px solid var(--line);gap:20px;font-size:1.25rem;visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s}
   .links.open{visibility:visible;opacity:1}
-  #menu{display:block;position:relative;z-index:95}
+  #menu{display:block;position:relative;z-index:95;order:4}
+  .login{position:relative;z-index:95;margin-left:auto;margin-right:-4px}
+  nav .links{margin-left:0}
   .hero-grid,.faq .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}
   .hero-grid{gap:28px;padding:80px 0 28px}
   .hero .cta-row{flex-wrap:nowrap}
@@ -199,7 +204,11 @@ body.lb-open{overflow:hidden}
   .lb-nav{grid-row:2}
   .lb-nav.next{grid-column:2;justify-self:end}
 }
+@media (max-width:420px){
+  .login .lg-m{display:none}.login .lg-s{display:inline}
+}
 @media (max-width:560px){
+  .login{padding:8px 14px}
   .hex{width:300px;top:-60px;right:-90px;opacity:.3}
   .pass h3{font-size:1.4rem}
   .pass .pr b{font-size:2rem}
@@ -214,6 +223,7 @@ body.lb-open{overflow:hidden}
 <nav id="nav">
   <div class="wrap">
     <a href="#top" class="logo" aria-label="Paradise Gym home"><i></i>Paradise Gym</a>
+    <a class="btn ghost login" href="https://paradisegym.gymmasteronline.com/portal/login" target="_blank" rel="noopener" aria-label="Member login (opens in a new tab)"><span class="lg-m">Member login</span><span class="lg-s">Login</span></a>
     <button id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
     <div class="links" id="links">
       <a href="#inside">Inside</a>

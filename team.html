@@ -51,22 +51,20 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px
 .btn.ghost{background:transparent;color:var(--text);border-color:#55617a}
 .btn.ghost:hover{border-color:var(--led);background:rgba(191,227,255,.08)}
 .links .btn{min-height:42px;padding:8px 18px}
+.login{min-height:42px;padding:8px 16px;font-size:.95rem;order:3;margin-left:-6px}
+.login .lg-s{display:none}
+nav .links{order:2;margin-left:auto}
 
 
 .hex{position:absolute;top:-30px;right:-40px;width:min(760px,95vw);z-index:-1;fill:none;stroke:var(--led);stroke-width:4;stroke-linejoin:round;filter:drop-shadow(0 0 10px rgba(130,195,255,.85));opacity:.5}
 .links a[aria-current]{color:var(--brass)}
-.head{position:relative;overflow:hidden;isolation:isolate;padding:clamp(96px,12vw,140px) 0 clamp(28px,4vw,44px)}
+.login{min-height:42px;padding:8px 16px;font-size:.95rem;order:3;margin-left:-6px}
+.login .lg-s{display:none}
+nav .links{order:2;margin-left:auto}
+.head{position:relative;overflow:hidden;isolation:isolate;padding:clamp(96px,12vw,140px) 0 clamp(24px,3.5vw,40px)}
 .head h1 em{font-style:normal;color:var(--brass)}
-.owner{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(8px,2vw,20px) 0 clamp(40px,6vw,72px)}
-.owner .ph{position:relative;border-radius:18px;overflow:hidden;background:var(--raised);box-shadow:0 0 0 1px var(--line),0 24px 60px rgba(0,0,0,.45);aspect-ratio:4/5}
-.owner .ph img{width:100%;height:100%;object-fit:cover}
-.owner .ph::after{content:"";position:absolute;inset:auto 0 0 0;height:34%;background:linear-gradient(0deg,rgba(5,7,11,.7),transparent);pointer-events:none}
-.owner h2{font-size:clamp(3.4rem,8vw,6.4rem)}
-.owner p.lede{max-width:460px}
-.owner .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.crew{background:var(--panel);border-block:1px solid var(--line)}
-.crew-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 28px;margin-bottom:26px}
-.crew-head .lede{margin-top:0;max-width:340px;font-size:1rem}
+.crew{background:var(--panel);border-block:1px solid var(--line);padding:clamp(28px,4vw,48px) 0 clamp(44px,6vw,72px)}
+.role{position:absolute;top:10px;left:10px;z-index:2;background:var(--brass);color:var(--ink);font-weight:700;font-size:.78rem;padding:4px 11px;border-radius:8px}
 .team{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .member{position:relative;display:block;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--raised);box-shadow:0 0 0 1px var(--line);transition:box-shadow .25s,transform .25s}
 .member img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
@@ -92,18 +90,18 @@ footer{padding:22px 0 28px;color:var(--dim);font-size:.9rem;border-top:1px solid
 @media (max-width:860px){
   .links{position:fixed;inset:0 0 auto 0;flex-direction:column;padding:80px 24px 30px;background:var(--wall);border-bottom:1px solid var(--line);gap:20px;font-size:1.25rem;visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s}
   .links.open{visibility:visible;opacity:1}
-  #menu{display:block;position:relative;z-index:95}
-  .owner{grid-template-columns:minmax(0,1fr);gap:22px}
-  .owner .ph{max-width:420px}
-}
+  #menu{display:block;position:relative;z-index:95;order:4}
+  .login{position:relative;z-index:95;margin-left:auto;margin-right:-4px}
+  nav .links{margin-left:0}
+    }
+@media (max-width:420px){.login .lg-m{display:none}.login .lg-s{display:inline}}
 @media (max-width:640px){
   .team{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   .who{padding:10px}
   .who b{font-size:1.5rem}
   .ig{font-size:.72rem;padding:3px 8px 3px 6px}
   .hex{width:300px;top:-40px;right:-90px;opacity:.3}
-  .owner .cta-row .btn{flex:1}
-  .join .cta-row .btn{flex:1 1 100%}
+    .join .cta-row .btn{flex:1 1 100%}
 }
 @media (max-width:360px){.ig svg{display:none}.ig{font-size:.66rem;padding:3px 7px}.who b{font-size:1.35rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}.member:hover,.member:hover img{transform:none}}
@@ -114,6 +112,7 @@ footer{padding:22px 0 28px;color:var(--dim);font-size:.9rem;border-top:1px solid
 <nav id="nav">
   <div class="wrap">
     <a href="index.html" class="logo" aria-label="Paradise Gym home"><i></i>Paradise Gym</a>
+    <a class="btn ghost login" href="https://paradisegym.gymmasteronline.com/portal/login" target="_blank" rel="noopener" aria-label="Member login (opens in a new tab)"><span class="lg-m">Member login</span><span class="lg-s">Login</span></a>
     <button id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
     <div class="links" id="links">
       <a href="index.html#inside">Inside</a>
@@ -136,26 +135,13 @@ footer{padding:22px 0 28px;color:var(--dim);font-size:.9rem;border-top:1px solid
   </div>
 </header>
 
-<section class="wrap owner" aria-labelledby="owner-name">
-  <div class="ph"><img src="images/team/elsa.webp" width="800" height="1000" decoding="async" fetchpriority="high" alt="Elsa, owner of Paradise Gym, posing in front of the California mural"></div>
-  <div>
-    <p class="kicker">Meet the owner</p>
-    <h2 id="owner-name">Elsa</h2>
-    <p class="lede">Owner of Paradise Gym. Stop by 1034 Arrow Hwy and say hi.</p>
-    <div class="cta-row">
-      <a class="btn" href="index.html#pricing">See memberships</a>
-      <a class="btn ghost" href="index.html#visit">Visit us</a>
-    </div>
-  </div>
-</section>
-
-<section class="crew pad" aria-labelledby="crew-h">
+<section class="crew" aria-label="Paradise Gym team">
   <div class="wrap">
-    <div class="crew-head">
-      <div><p class="kicker">Follow along</p><h2 id="crew-h">The crew</h2></div>
-      <p class="lede">Tap a photo to open their Instagram in a new tab.</p>
-    </div>
     <ul class="team">
+      <li><a class="member" href="https://www.instagram.com/elsaduenez/" target="_blank" rel="noopener" aria-label="Elsa (owner) on Instagram, @elsaduenez (opens in a new tab)">
+        <span class="role">Owner</span><img src="images/team/elsa.webp" width="720" height="900" fetchpriority="high" decoding="async" alt="Elsa, owner of Paradise Gym, standing in front of the gym's California mural">
+        <span class="who"><b>Elsa</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@elsaduenez</span></span>
+      </a></li>
       <li><a class="member" href="https://www.instagram.com/devdog1103/" target="_blank" rel="noopener" aria-label="Devin on Instagram, @devdog1103 (opens in a new tab)">
         <img src="images/team/devin.webp" width="720" height="900" loading="lazy" decoding="async" alt="Devin, Paradise Gym team member, standing in front of the gym's California mural">
         <span class="who"><b>Devin</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@devdog1103</span></span>
@@ -223,6 +209,18 @@ footer{padding:22px 0 28px;color:var(--dim);font-size:.9rem;border-top:1px solid
       <li><a class="member" href="https://www.instagram.com/big_jay23_/" target="_blank" rel="noopener" aria-label="Jay on Instagram, @big_jay23_ (opens in a new tab)">
         <img src="images/team/jay.webp" width="720" height="900" loading="lazy" decoding="async" alt="Jay, Paradise Gym team member, standing in front of the gym's California mural">
         <span class="who"><b>Jay</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@big_jay23_</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/trainwitmando/" target="_blank" rel="noopener" aria-label="Mando on Instagram, @trainwitmando (opens in a new tab)">
+        <img src="images/team/mando.webp" width="720" height="900" loading="lazy" decoding="async" alt="Mando, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Mando</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@trainwitmando</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/fiit365_training/" target="_blank" rel="noopener" aria-label="Steve on Instagram, @fiit365_training (opens in a new tab)">
+        <img src="images/team/steve.webp" width="720" height="900" loading="lazy" decoding="async" alt="Steve, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Steve</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@fiit365_training</span></span>
+      </a></li>
+      <li><a class="member" href="https://www.instagram.com/brandonsosa_99/" target="_blank" rel="noopener" aria-label="Brandon on Instagram, @brandonsosa_99 (opens in a new tab)">
+        <img src="images/team/brandon.webp" width="720" height="900" loading="lazy" decoding="async" alt="Brandon, Paradise Gym team member, standing in front of the gym's California mural">
+        <span class="who"><b>Brandon</b><span class="ig"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@brandonsosa_99</span></span>
       </a></li>
     </ul>
   </div>
