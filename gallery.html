@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gym Photo Gallery | Paradise Gym, San Dimas CA</title>
+<meta name="description" content="30 photos of the newly renovated Paradise Gym in San Dimas, CA: hex-lit training floor, plate-loaded and selectorized machines, sauna cabins and rain showers.">
+<meta property="og:title" content="Gym photo gallery | Paradise Gym, San Dimas">
+<meta property="og:description" content="Take a look inside the newly renovated 24/7 gym: the floor, the machines and the recovery area.">
+<meta property="og:image" content="images/gallery/hex-ceiling.webp">
+<meta name="theme-color" content="#0a0d14">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 6l38 22v44L50 94 12 72V28z' fill='none' stroke='%23bfe3ff' stroke-width='10'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* colours sampled from the renovated interior */
+:root{
+  --wall:#0a0d14; --panel:#111622; --raised:#181f2e; --line:#283145;
+  --text:#f4f7fc; --dim:#aeb8ca; --led:#bfe3ff; --brass:#dda65c; --brass-deep:#865719;
+  --porcelain:#edf0f4; --ink:#10141d; --slate:#4c586c;
+  --display:'Big Shoulders Display',Impact,sans-serif;
+  --body:'Figtree',system-ui,-apple-system,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{font-family:var(--body);background:var(--wall);color:var(--text);line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--led);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:900;text-transform:uppercase;line-height:.92}
+h1{font-size:clamp(3.3rem,7.4vw,6.2rem)}
+h2{font-size:clamp(2.4rem,5vw,4rem)}
+.lede{font-size:1.08rem;color:var(--dim);max-width:520px;margin-top:12px}
+.kicker{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--led);margin-bottom:12px}
+.kicker::before{content:"";width:14px;height:16px;background:var(--led);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.pad{padding:clamp(44px,6vw,80px) 0}
+
+nav{position:fixed;inset:0 0 auto 0;z-index:90;padding:10px 0;transition:background .3s,box-shadow .3s}
+nav.scrolled{background:rgba(10,13,20,.96);box-shadow:0 1px 0 var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{white-space:nowrap;flex-shrink:0;display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:900;font-size:1.6rem;text-transform:uppercase}
+.logo i{width:20px;height:23px;background:var(--led);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.links{display:flex;align-items:center;gap:26px;font-weight:600;font-size:.95rem}
+.links a:not(.btn):hover{color:var(--brass)}
+#menu{display:none;background:none;border:0;color:var(--text);font:700 1rem var(--body);cursor:pointer;padding:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:10px;font:700 1rem var(--body);background:var(--brass);color:var(--ink);border:2px solid var(--brass);cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
+.btn:hover{background:#f0bd74;border-color:#f0bd74;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--text);border-color:#55617a}
+.btn.ghost:hover{border-color:var(--led);background:rgba(191,227,255,.08)}
+.links .btn{min-height:42px;padding:8px 18px}
+.login{min-height:42px;padding:8px 16px;font-size:.95rem;order:3;margin-left:-6px;white-space:nowrap;flex:none}
+.login .lg-s{display:none}
+nav .links{order:2;margin-left:auto}
+
+
+.hex{position:absolute;top:-30px;right:-40px;width:min(760px,95vw);z-index:-1;fill:none;stroke:var(--led);stroke-width:4;stroke-linejoin:round;filter:drop-shadow(0 0 10px rgba(130,195,255,.85));opacity:.5}
+.links a[aria-current]{color:var(--brass)}
+.login{min-height:42px;padding:8px 16px;font-size:.95rem;order:3;margin-left:-6px;white-space:nowrap;flex:none}
+.login .lg-s{display:none}
+nav .links{order:2;margin-left:auto}
+.head{position:relative;overflow:hidden;isolation:isolate;padding:clamp(96px,12vw,140px) 0 clamp(24px,3.5vw,40px)}
+.head h1 em{font-style:normal;color:var(--brass)}
+.gsec{padding:clamp(28px,4vw,48px) 0 clamp(8px,2vw,16px)}
+.gsec:nth-of-type(odd){background:var(--panel);border-block:1px solid var(--line)}
+.ghead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:18px}
+.ghead h2{font-size:clamp(2rem,4vw,3rem)}
+.ghead p{color:var(--dim)}
+.ggrid{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding-bottom:clamp(28px,4vw,48px)}
+.gt{position:relative;display:block;width:100%;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:var(--raised);box-shadow:0 0 0 1px var(--line);border:0;padding:0;color:inherit;cursor:zoom-in;text-align:left;transition:box-shadow .25s,transform .25s}
+.gt img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gt::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(0deg,rgba(5,7,11,.92),transparent);pointer-events:none}
+.gt .cap{position:absolute;left:12px;right:12px;bottom:10px;z-index:1;font-weight:700;font-size:.92rem;line-height:1.2;text-shadow:0 1px 3px rgba(0,0,0,.8)}
+.gt:hover,.gt:focus-visible{box-shadow:0 0 0 2px var(--brass),0 16px 36px rgba(0,0,0,.5);transform:translateY(-3px)}
+.gt:hover img{transform:scale(1.04)}
+.join{background:var(--porcelain);color:var(--ink);text-align:center}
+.join .kicker{justify-content:center;color:var(--brass-deep)}
+.join .kicker::before{background:var(--brass-deep)}
+.join .lede{margin-inline:auto;color:var(--slate)}
+.join .cta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:24px}
+.join .btn.ghost{color:var(--ink);border-color:var(--ink)}
+.join .btn.ghost:hover{background:#fff;border-color:var(--ink)}
+footer{padding:22px 0 28px;color:var(--dim);font-size:.9rem;border-top:1px solid var(--line)}
+.foot a{margin-left:14px;font-weight:600;color:var(--text);text-decoration:underline;text-underline-offset:3px}
+.foot a:hover{color:var(--brass)}
+/* lightbox */
+body.lb-open{overflow:hidden}
+.lb{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;background:transparent;color:var(--text);overflow:hidden}
+.lb::backdrop{background:rgba(5,7,11,.96)}
+.lb[open]{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;padding:76px 14px 20px}
+.lb-x{position:absolute;top:16px;right:16px}
+.lb-fig{display:grid;gap:14px;justify-items:center;min-width:0}
+.lb-fig img{max-width:100%;max-height:calc(100svh - 176px);object-fit:contain;border-radius:14px;touch-action:pan-y;user-select:none}
+.lb-fig figcaption{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;text-align:center}
+.lb-n{color:var(--dim)}
+.lb-nav{width:52px;height:52px;border-radius:10px;display:grid;place-items:center;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.35);color:var(--text);cursor:pointer;font-size:1.6rem;line-height:1}
+
+
+@media (max-width:1000px){.ggrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:860px){
+  .links{position:fixed;inset:0 0 auto 0;flex-direction:column;padding:80px 24px 30px;background:var(--wall);border-bottom:1px solid var(--line);gap:20px;font-size:1.25rem;visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s}
+  .links.open{visibility:visible;opacity:1}
+  #menu{display:block;position:relative;z-index:95;order:4}
+  .login{position:relative;z-index:95;margin-left:auto;margin-right:0;min-height:40px;padding:6px 14px}
+  nav{padding:8px 0}
+  nav .wrap{gap:10px}
+  .logo{font-size:1.4rem;gap:8px;white-space:nowrap;flex-shrink:0}
+  #menu{padding:10px 4px 10px 8px}
+  nav .links{margin-left:0}
+  .lb[open]{grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) auto}
+  .lb-fig{grid-column:1/-1;grid-row:1}
+  .lb-nav{grid-row:2}
+  .lb-nav.next{grid-column:2;justify-self:end}
+}
+@media (max-width:384px){.login .lg-m{display:none}.login .lg-s{display:inline}.logo{font-size:1.25rem;gap:6px}.logo i{width:17px;height:20px}}
+@media (max-width:640px){
+  .ggrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .gt .cap{font-size:.8rem;left:10px;right:10px;bottom:8px}
+  .hex{width:300px;top:-40px;right:-90px;opacity:.3}
+  .join .cta-row .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}.gt:hover,.gt:hover img{transform:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="Paradise Gym home"><i></i>Paradise Gym</a>
+    <a class="btn ghost login" href="https://paradisegym.gymmasteronline.com/portal/login" target="_blank" rel="noopener" aria-label="Member login (opens in a new tab)"><span class="lg-m">Member Login</span><span class="lg-s">Login</span></a>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+    <div class="links" id="links">
+      <a href="index.html#inside">Inside</a>
+      <a href="gallery.html" aria-current="page">Gallery</a>
+      <a href="team.html">Team</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="index.html#visit">Visit</a>
+      <a class="btn" href="index.html#pricing">Join Now</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<header class="head" id="top">
+  <svg class="hex" viewBox="0 0 520 320" aria-hidden="true"><path d="M132 66L101 120L39 120L8 66L39 12L101 12Z"/><path d="M232 124L201 177L139 177L108 124L139 70L201 70Z"/><path d="M232 239L201 293L139 293L108 239L139 185L201 185Z"/><path d="M332 66L301 120L239 120L208 66L239 12L301 12Z"/><path d="M432 124L401 177L339 177L308 124L339 70L401 70Z"/><path d="M432 239L401 293L339 293L308 239L339 185L401 185Z"/><path d="M532 66L501 120L439 120L408 66L439 12L501 12Z"/><path d="M332 181L301 235L239 235L208 181L239 128L301 128Z"/></svg>
+  <div class="wrap">
+    <p class="kicker">Inside Paradise</p>
+    <h1>The <em>gallery</em></h1>
+    <p class="lede">30 photos of our newly renovated San Dimas gym. Tap any photo to see it full size.</p>
+  </div>
+</header>
+
+<section class="gsec" id="the-floor" aria-labelledby="h-the-floor">
+  <div class="wrap">
+    <div class="ghead"><h2 id="h-the-floor">The floor</h2><p>Hex lights, black rubber floors and room to move.</p></div>
+    <ul class="ggrid">
+        <li><button class="gt shot" type="button" data-full="images/gallery/hex-ceiling.webp" data-cap="Hex ceiling lights" aria-label="View larger: Hex ceiling lights"><img src="images/gallery/hex-ceiling.webp" width="720" height="1280" decoding="async" alt="White hexagon LED lights covering the gym ceiling." style="object-position:50% 40%"><span class="cap">Hex ceiling lights</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/platform-racks.webp" data-cap="Lifting platform and power racks" aria-label="View larger: Lifting platform and power racks"><img src="images/gallery/platform-racks.webp" width="720" height="1280" decoding="async" alt="A lifting platform and power racks under a hex light ceiling, with a plyo box nearby." style="object-position:50% 50%"><span class="cap">Lifting platform and power racks</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/paradise-wall-2.webp" data-cap="The Paradise wall" aria-label="View larger: The Paradise wall"><img src="images/gallery/paradise-wall-2.webp" width="720" height="1280" decoding="async" alt="Paradise Gym painted in gold script on a black wall, with benches and machines below." style="object-position:50% 55%"><span class="cap">The Paradise wall</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/main-aisle.webp" data-cap="The main aisle" aria-label="View larger: The main aisle"><img src="images/gallery/main-aisle.webp" width="720" height="1280" decoding="async" alt="A long view down the main aisle of the gym with machines on both sides." style="object-position:50% 60%"><span class="cap">The main aisle</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/strength-floor.webp" data-cap="The strength floor" aria-label="View larger: The strength floor"><img src="images/gallery/strength-floor.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A wide view of the strength floor with plate-loaded machines on black rubber flooring." style="object-position:50% 60%"><span class="cap">The strength floor</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/benches-dumbbells.webp" data-cap="Benches and dumbbells" aria-label="View larger: Benches and dumbbells"><img src="images/gallery/benches-dumbbells.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Adjustable benches and a row of dumbbells in front of a gym mural." style="object-position:50% 70%"><span class="cap">Benches and dumbbells</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/cable-rig.webp" data-cap="Multi-station cable rig" aria-label="View larger: Multi-station cable rig"><img src="images/gallery/cable-rig.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A multi-station cable rig on the gym floor with a mural behind it." style="object-position:50% 55%"><span class="cap">Multi-station cable rig</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/paradise-letters.webp" data-cap="Paradise lettering" aria-label="View larger: Paradise lettering"><img src="images/gallery/paradise-letters.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Close view of gold Paradise lettering painted on the black block wall." style="object-position:50% 40%"><span class="cap">Paradise lettering</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/humble-neon.webp" data-cap="Humble Hustle neon" aria-label="View larger: Humble Hustle neon"><img src="images/gallery/humble-neon.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A glowing Humble Hustle neon sign on a green wall." style="object-position:50% 50%"><span class="cap">Humble Hustle neon</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/california-mural-2.webp" data-cap="California mural" aria-label="View larger: California mural"><img src="images/gallery/california-mural-2.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A large mural framed by white LED strips under a California road sign." style="object-position:50% 40%"><span class="cap">California mural</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/lounge.webp" data-cap="Lounge with big-screen TV" aria-label="View larger: Lounge with big-screen TV"><img src="images/gallery/lounge.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A lounge with a large sofa, wood-look floor and a wall-mounted TV." style="object-position:50% 55%"><span class="cap">Lounge with big-screen TV</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/epoxy-floor.webp" data-cap="Marbled epoxy floor" aria-label="View larger: Marbled epoxy floor"><img src="images/gallery/epoxy-floor.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A glossy marbled epoxy floor beside a wall of glass and mirrors." style="object-position:50% 55%"><span class="cap">Marbled epoxy floor</span></button></li>
+    </ul>
+  </div>
+</section>
+<section class="gsec" id="strength-machines" aria-labelledby="h-strength-machines">
+  <div class="wrap">
+    <div class="ghead"><h2 id="h-strength-machines">Strength machines</h2><p>Plate-loaded and selectorized machines for every muscle group.</p></div>
+    <ul class="ggrid">
+        <li><button class="gt shot" type="button" data-full="images/gallery/plate-press.webp" data-cap="Plate-loaded press machine" aria-label="View larger: Plate-loaded press machine"><img src="images/gallery/plate-press.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A black plate-loaded press machine on the gym floor." style="object-position:50% 55%"><span class="cap">Plate-loaded press machine</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/plate-press-2.webp" data-cap="Plate-loaded press" aria-label="View larger: Plate-loaded press"><img src="images/gallery/plate-press-2.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A plate-loaded press machine loaded with gray plates." style="object-position:50% 55%"><span class="cap">Plate-loaded press</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/incline-press.webp" data-cap="Plate-loaded incline press" aria-label="View larger: Plate-loaded incline press"><img src="images/gallery/incline-press.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A plate-loaded incline press with an angled bench and loaded plates." style="object-position:50% 55%"><span class="cap">Plate-loaded incline press</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/leg-machine.webp" data-cap="Plate-loaded leg machine" aria-label="View larger: Plate-loaded leg machine"><img src="images/gallery/leg-machine.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Angled foot plates on a plate-loaded leg machine with a padded seat." style="object-position:50% 50%"><span class="cap">Plate-loaded leg machine</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/press-machine.webp" data-cap="Selectorized press machine" aria-label="View larger: Selectorized press machine"><img src="images/gallery/press-machine.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A black selectorized press machine with a padded seat." style="object-position:50% 55%"><span class="cap">Selectorized press machine</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/multi-flyer.webp" data-cap="Standing multi-flyer" aria-label="View larger: Standing multi-flyer"><img src="images/gallery/multi-flyer.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A standing multi-flyer machine with a weight stack against a black block wall." style="object-position:50% 55%"><span class="cap">Standing multi-flyer</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/arm-curl.webp" data-cap="Arm curl machine" aria-label="View larger: Arm curl machine"><img src="images/gallery/arm-curl.webp" width="720" height="1280" loading="lazy" decoding="async" alt="An arm curl machine with a padded arm rest and weight stack." style="object-position:50% 50%"><span class="cap">Arm curl machine</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/pullup-assist.webp" data-cap="Assisted pull-up machine" aria-label="View larger: Assisted pull-up machine"><img src="images/gallery/pullup-assist.webp" width="720" height="1280" loading="lazy" decoding="async" alt="An assisted pull-up machine with overhead handles, a kneeling pad and a weight stack." style="object-position:50% 50%"><span class="cap">Assisted pull-up machine</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/station-red.webp" data-cap="Selectorized strength station" aria-label="View larger: Selectorized strength station"><img src="images/gallery/station-red.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A strength station with red pads, a weight stack and a textured step platform." style="object-position:50% 50%"><span class="cap">Selectorized strength station</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/station-handle.webp" data-cap="Cable station" aria-label="View larger: Cable station"><img src="images/gallery/station-handle.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A cable station with a red handle and a weight stack." style="object-position:50% 50%"><span class="cap">Cable station</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/hip-machine.webp" data-cap="Hip machine" aria-label="View larger: Hip machine"><img src="images/gallery/hip-machine.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A seated hip machine with padded leg levers against a black block wall." style="object-position:50% 55%"><span class="cap">Hip machine</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/hip-thrust.webp" data-cap="Hip thrust machine" aria-label="View larger: Hip thrust machine"><img src="images/gallery/hip-thrust.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A hip thrust machine and a selectorized weight stack on black rubber flooring." style="object-position:50% 60%"><span class="cap">Hip thrust machine</span></button></li>
+    </ul>
+  </div>
+</section>
+<section class="gsec" id="recover" aria-labelledby="h-recover">
+  <div class="wrap">
+    <div class="ghead"><h2 id="h-recover">Recover</h2><p>Sauna cabins, rain showers and a backlit vanity.</p></div>
+    <ul class="ggrid">
+        <li><button class="gt shot" type="button" data-full="images/gallery/sauna-plants.webp" data-cap="Sauna cabins and palms" aria-label="View larger: Sauna cabins and palms"><img src="images/gallery/sauna-plants.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Wood-framed sauna cabins beside a bench and palm plants under hex lights." style="object-position:50% 55%"><span class="cap">Sauna cabins and palms</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/rec-mirror.webp" data-cap="Backlit mirror wall" aria-label="View larger: Backlit mirror wall"><img src="images/gallery/rec-mirror.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A wide mirror set into a wood slat wall with warm amber backlighting." style="object-position:50% 55%"><span class="cap">Backlit mirror wall</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/rec-vanity-wide.webp" data-cap="Vanity area" aria-label="View larger: Vanity area"><img src="images/gallery/rec-vanity-wide.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A row of backlit mirrors and black stone counters on a wood slat wall." style="object-position:50% 60%"><span class="cap">Vanity area</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/rec-vanity.webp" data-cap="Backlit vanity mirror" aria-label="View larger: Backlit vanity mirror"><img src="images/gallery/rec-vanity.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A large backlit mirror over a black stone counter." style="object-position:50% 55%"><span class="cap">Backlit vanity mirror</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/rec-faucet.webp" data-cap="Brass faucets" aria-label="View larger: Brass faucets"><img src="images/gallery/rec-faucet.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A brass faucet running into a white sink on a black stone counter." style="object-position:50% 50%"><span class="cap">Brass faucets</span></button></li>
+        <li><button class="gt shot" type="button" data-full="images/gallery/rec-shower.webp" data-cap="Rain shower" aria-label="View larger: Rain shower"><img src="images/gallery/rec-shower.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A square rain shower head spraying water in a dark shower stall." style="object-position:50% 50%"><span class="cap">Rain shower</span></button></li>
+    </ul>
+  </div>
+</section>
+
+<section class="join pad">
+  <div class="wrap">
+    <p class="kicker">Train with us</p>
+    <h2>Come see it in person</h2>
+    <p class="lede">Open 24/7 in San Dimas. No sign-up fee, and a Day Pass is $35.</p>
+    <div class="cta-row">
+      <a class="btn" href="index.html#pricing">See Memberships</a>
+      <a class="btn ghost" href="https://paradisegym.gymmasteronline.com/portal/signup/details/f982b625ee934128fbfaff60c5b52a7a?companyid=2&amp;utm_medium=referral&amp;utm_source=website" target="_blank" rel="noopener">Day Pass ($35)</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap foot">© <span id="yr">2026</span> Paradise Gym. 1034 W Arrow Hwy, Unit G, San Dimas, CA 91773. <a href="index.html">Back to home</a></div></footer>
+
+<dialog class="lb" id="lb" aria-label="Photo viewer">
+  <button class="btn ghost lb-x" type="button" id="lbclose">Close</button>
+  <button class="lb-nav prev" type="button" id="lbprev" aria-label="Previous photo">&#8249;</button>
+  <figure class="lb-fig">
+    <img id="lbimg" alt="" draggable="false">
+    <figcaption><b id="lbcap"></b> <span class="lb-n" id="lbcount"></span></figcaption>
+  </figure>
+  <button class="lb-nav next" type="button" id="lbnext" aria-label="Next photo">&#8250;</button>
+</dialog>
+
+<script>
+(() => {
+  const $ = (s, c = document) => c.querySelector(s);
+  const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+  $('#yr').textContent = new Date().getFullYear();
+  const nav = $('#nav'), menu = $('#menu'), links = $('#links');
+  const onScroll = () => nav.classList.toggle('scrolled', scrollY > 30);
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  const setMenu = o => { links.classList.toggle('open', o); menu.setAttribute('aria-expanded', o); menu.textContent = o ? 'Close' : 'Menu'; };
+  menu.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+  /* ---------- photo gallery lightbox ---------- */
+  const shots = $$('.shot'), lb = $('#lb');
+  if (shots.length && lb && typeof lb.showModal === 'function') {
+    const lbImg = $('#lbimg'), lbCap = $('#lbcap'), lbCount = $('#lbcount');
+    let cur = 0, opener = null, x0 = null;
+    const at = i => shots[(i + shots.length) % shots.length];
+    function show(i) {
+      cur = (i + shots.length) % shots.length;
+      const s = shots[cur];
+      lbImg.src = s.dataset.full;
+      lbImg.alt = $('img', s).alt;
+      lbCap.textContent = s.dataset.cap;
+      lbCount.textContent = `${cur + 1} of ${shots.length}`;
+      [cur + 1, cur - 1].forEach(k => { new Image().src = at(k).dataset.full; });   // warm the neighbours
+    }
+    function openAt(i, from) {
+      opener = from;
+      show(i);
+      const gap = innerWidth - document.documentElement.clientWidth;               // keep the page from jumping when the scrollbar hides
+      if (gap > 0) document.body.style.paddingRight = gap + 'px';
+      document.body.classList.add('lb-open');
+      lb.showModal();
+    }
+    shots.forEach((s, i) => s.addEventListener('click', () => openAt(i, s)));
+    $('#lbclose').addEventListener('click', () => lb.close());
+    $('#lbprev').addEventListener('click', () => show(cur - 1));
+    $('#lbnext').addEventListener('click', () => show(cur + 1));
+    lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });         // click outside the photo
+    lb.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1); }
+    });
+    lb.addEventListener('close', () => {
+      document.body.classList.remove('lb-open'); document.body.style.paddingRight = '';
+      lbImg.removeAttribute('src');
+      if (opener) opener.focus({ preventScroll: true });
+    });
+    /* swipe left / right on touch screens */
+    lbImg.addEventListener('pointerdown', e => { x0 = e.clientX; });
+    lbImg.addEventListener('pointercancel', () => { x0 = null; });
+    lbImg.addEventListener('pointerup', e => {
+      if (x0 === null) return;
+      const dx = e.clientX - x0; x0 = null;
+      if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1));
+    });
+  }
+})();
+</script>
+</body>
+</html>
